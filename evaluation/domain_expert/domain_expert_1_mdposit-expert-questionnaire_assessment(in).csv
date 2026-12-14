@@ -1,0 +1,27 @@
+;MD-A00405;10.5281/zenodo.18467186;MD-A003NV;10.5281/zenodo.14361420;MD-A00C4E;MD-A003ZZ;;;;
+G1.1 Does at least one dataset identifier have a known namespace and match the syntax for that namespace?;1;1;1;1;1;1;;Legend;1;entry passes domain-expert check
+G1.2 Does a record identifier match the requested dataset and version level, directly or through a documented alias?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;0;entry fails domain-expert check
+G2.1 Is there a nonblank title that contains more than a placeholder?;1;1;1;1;1;1;;;N/A;can’t be evaluated for check: data/predicate missing from the data collection / schema
+G2.2 Does a title identify the subject, data form, scale, place, time or origin of the data?;1;1;1;1;1;0;;;don’t understand;check doesn’t make sense w.r.t. MD simulations
+G3.1 Does any description identify what the dataset contains?;1;1;1;0;0;0;;;;
+G3.2 Does a description give a fact about the data beyond what any title says?;1;1;1;1;0;0;;;;
+G4.1 Is there at least one searchable keyword, subject label or indexable subject code?;1;0;1;1;1;1;;;;
+G4.2 Can every subject term be assessed against the title or description without a clear topical mismatch?;1;N/A – predicate failed, check can’t tell;1;1;1;1;;;;
+G4.3 Does every controlled subject identify an existing vocabulary concept and use a matching label?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;;
+G5.1 Does the record identify a specific scientific kind of data?;1;1;1;1;1;1;;;;
+G5.2 Does the record describe how the data are structured for analysis?;1;1;1;0;1;1;;;;
+G5.3 Is the file list complete, with an identifiable format for every data file and at least one data file?;1;1;1;N/A – can’t assess without analysing files;1;1;;;;
+G6.1 Does the record name a creator, contributor or publisher?;1;1;1;1;1;1;;;;
+G6.2 Does each listed person or organisation have a role as specific as the repository requires?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;;
+G6.3 Is every supplied actor identifier valid, registered and linked to a person or organisation with a matching name?;0;1;0;1;0;0;;;;
+G6.4 Does the record link a named institution to producing or publishing the dataset?;1;1;1;1;1;1;;;;
+G6.5 Is there a valid publication or update date?;1;1;1;1;1;1;;;;
+G7.1 Can readers tell what object or population was studied?;1;1;1;1;1;1;;;;
+G7.2 Does at least one variable have a meaningful name and a link to the object or population it describes?;1;1;1;1;1;1;;;;
+G7.3 Does a valid place or geometry identify where the data were collected or which area they represent?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;;
+G7.4 Does a valid date or interval identify when observations or the represented events took place?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;;
+G8.1 Is at least one production method or instrument identified, with a role and scope for each?;1;1;1;1;1;1;;;;
+G9.1 Does at least one relationship name a specific target identifier or URI and explain its connection to the dataset?;1;1;1;0;0;0;;;;
+G9.2 Does each supplied target identifier have valid syntax and agree with its declared scheme?;1;1;1;N/A;N/A;N/A;;;;
+G9.3 Does each declared relationship have a specific type and a clear direction, or a symmetric type?;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;don’t understand;;;;
+G9.4 Does every related identifier with a known resolver reach a destination specific to its target?;1;1;1;N/A;N/A;N/A;;;;

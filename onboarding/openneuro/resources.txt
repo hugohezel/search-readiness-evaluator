@@ -1,0 +1,111 @@
+OpenNeuro — Neuroimaging
+Collected: 2026-11-18
+Metadata provider: OpenNeuro native public GraphQL API
+Object level: Published dataset snapshot, identified by dataset ID and version tag
+Saved representation: Native GraphQL JSON envelope; one snapshot in data.snapshot, with explicitly selected metadata
+Scope: data.snapshot.dataset describes the current dataset container. The files query lists only root entries, and summary.subjects contains subject labels.
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official GraphQL API guide and versioned snapshot examples
+https://docs.openneuro.org/api.html
+
+Official dataset, BIDS metadata and access guide
+https://docs.openneuro.org/user_guide.html
+
+Live response schema: Snapshot, Description, Summary, Dataset, Metadata, DatasetFile and RelatedObject
+https://openneuro.org/crn/graphql
+Use the POST request under LIVE SCHEMA INTROSPECTION below.
+
+Pinned official Snapshot schema source
+https://raw.githubusercontent.com/OpenNeuroOrg/openneuro/8fc0c28d7fb8dddb7eb58468b081afb9933832d7/packages/openneuro-server/src/graphql/schema/snapshot.ts
+
+Pinned official BIDS Description schema source
+https://raw.githubusercontent.com/OpenNeuroOrg/openneuro/8fc0c28d7fb8dddb7eb58468b081afb9933832d7/packages/openneuro-server/src/graphql/schema/description.ts
+
+Pinned official Summary and scientific Metadata schema source
+https://raw.githubusercontent.com/OpenNeuroOrg/openneuro/8fc0c28d7fb8dddb7eb58468b081afb9933832d7/packages/openneuro-server/src/graphql/schema/metadata.ts
+
+Pinned official Dataset container schema source
+https://raw.githubusercontent.com/OpenNeuroOrg/openneuro/8fc0c28d7fb8dddb7eb58468b081afb9933832d7/packages/openneuro-server/src/graphql/schema/dataset.ts
+
+Pinned official root-query and argument definitions
+https://raw.githubusercontent.com/OpenNeuroOrg/openneuro/8fc0c28d7fb8dddb7eb58468b081afb9933832d7/packages/openneuro-server/src/graphql/schema/query.ts
+
+BIDS dataset-description field definitions
+https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html
+Note: Current standard reference. Earlier BIDS versions and the GraphQL-exposed projection can support different fields.
+
+DISCOVERY REQUEST USED
+POST https://openneuro.org/crn/graphql
+{
+  "query": "query { datasets(first:8, modality:\"eeg\") { edges { node { id name public latestSnapshot { id tag } } } } }"
+}
+
+LIVE SCHEMA INTROSPECTION
+POST https://openneuro.org/crn/graphql
+Content-Type: application/json
+{
+  "query": "query OnboardingResponseSchema { t0:__type(name:\"Snapshot\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t1:__type(name:\"Description\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t2:__type(name:\"Summary\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t3:__type(name:\"Dataset\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t4:__type(name:\"Metadata\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t5:__type(name:\"DatasetFile\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } t6:__type(name:\"RelatedObject\") { name description fields { name description args { name type {kind name ofType {kind name ofType {kind name}}}} type {kind name ofType {kind name ofType {kind name}}}} } }"
+}
+
+SHARED RECORD QUERY
+POST https://openneuro.org/crn/graphql
+Content-Type: application/json
+Send a JSON body with query set to the following text and variables set as listed for each record:
+query OnboardingSnapshot($datasetId: ID!, $tag: String!) {
+  snapshot(datasetId: $datasetId, tag: $tag) {
+    id tag created hexsha readme size
+    description {
+      id Name BIDSVersion DatasetType Authors SeniorAuthor License DatasetDOI
+      Acknowledgements HowToAcknowledge Funding EthicsApprovals ReferencesAndLinks
+    }
+    summary {
+      id schemaVersion dataProcessed modalities primaryModality secondaryModalities
+      sessions subjects tasks totalFiles size
+    }
+    related { id kind relation description }
+    files(recursive: false) { id filename directory annexed size urls }
+    dataset {
+      id name public created publishDate
+      metadata {
+        datasetId datasetName datasetUrl species studyDesign studyDomain
+        studyLongitudinal dxStatus ages modalities tasksCompleted trialCount
+        dataProcessed syntheticDataset associatedPaperDOI openneuroPaperDOI
+        seniorAuthor grantFunderName grantIdentifier firstSnapshotCreatedAt latestSnapshotCreatedAt
+      }
+    }
+  }
+}
+
+SAVED SINGLE-RECORD REQUESTS
+Every file is an unchanged successful response body.
+
+01_ds000001_v1.0.0.json
+Record ID: ds000001:1.0.0
+Title: Balloon Analog Risk-taking Task
+POST https://openneuro.org/crn/graphql
+Variables: {"datasetId": "ds000001", "tag": "1.0.0"}
+
+02_ds000117_v2.0.0.json
+Record ID: ds000117:2.0.0
+Title: Multisubject, multimodal face processing
+POST https://openneuro.org/crn/graphql
+Variables: {"datasetId": "ds000117", "tag": "2.0.0"}
+
+03_ds000224_v1.0.4.json
+Record ID: ds000224:1.0.4
+Title: The Midnight Scan Club (MSC) dataset
+POST https://openneuro.org/crn/graphql
+Variables: {"datasetId": "ds000224", "tag": "1.0.4"}
+
+04_ds000248_v1.2.4.json
+Record ID: ds000248:1.2.4
+Title: ' ' (whitespace-only source value)
+POST https://openneuro.org/crn/graphql
+Variables: {"datasetId": "ds000248", "tag": "1.2.4"}
+
+05_ds001787_v1.1.1.json
+Record ID: ds001787:1.1.1
+Title: EEG meditation study
+POST https://openneuro.org/crn/graphql
+Variables: {"datasetId": "ds001787", "tag": "1.1.1"}

@@ -1,0 +1,46 @@
+NOMAD Central — Computational materials science
+Collected: 2026-11-18
+Metadata provider: NOMAD Central native REST API
+Object level: One computational entry, not a dataset collection
+Saved representation: GET /entries/{entry_id} JSON envelope; indexed metadata in data
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Live canonical OpenAPI response schema, including GET /entries/{entry_id}
+https://nomad-lab.eu/backend/api/v1/openapi.json
+
+Official REST API conventions and deployment discovery
+https://docs.nomad-lab.eu/reference/api.html
+
+Official metainfo data model and quantity semantics
+https://docs.nomad-lab.eu/reference/metainfo.html
+
+DISCOVERY / FIELD-DISCOVERY REQUEST USED
+https://nomad-lab.eu/prod/v1/api/v1/entries?owner=public&page_size=20
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_aflow_vasp.json
+Record ID: ----9KNOtIZc9bDFEWxgjeSRsJrC
+Title: CaFe2Re
+GET https://nomad-lab.eu/prod/v1/api/v1/entries/----9KNOtIZc9bDFEWxgjeSRsJrC
+
+02_alexandria_vasp.json
+Record ID: ----RI8vSrvtlWU73ctN1LnEc0xu
+Title: BaTcIr2 VASP GeometryOptimization simulation
+GET https://nomad-lab.eu/prod/v1/api/v1/entries/----RI8vSrvtlWU73ctN1LnEc0xu
+
+03_oe62_fhi_aims.json
+Record ID: ---3HrM-PlJCZ5L_1qZAV9hLQPCA
+Title: C2H5N5
+GET https://nomad-lab.eu/prod/v1/api/v1/entries/---3HrM-PlJCZ5L_1qZAV9hLQPCA
+
+04_germanium_fhi_aims.json
+Record ID: ---4eU2C9etN8DMau8TeC-EBUM0I
+Title: Ge42
+GET https://nomad-lab.eu/prod/v1/api/v1/entries/---4eU2C9etN8DMau8TeC-EBUM0I
+
+05_quantum_espresso.json
+Record ID: ---5IlI80yY5VWEpBMT_H-TBHOiH
+Title: O48Sr16Ti16 Quantum Espresso simulation
+GET https://nomad-lab.eu/prod/v1/api/v1/entries/---5IlI80yY5VWEpBMT_H-TBHOiH

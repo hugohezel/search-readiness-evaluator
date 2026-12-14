@@ -1,0 +1,53 @@
+ENA — Sequence data
+Collected: 2026-11-18
+Metadata provider: EMBL-EBI ENA Portal API
+Object level: Study/project metadata, result=study
+Saved representation: Native JSON search result array containing exactly one study; fields=all
+Binding root: The single study object inside the array. For example, study_title is a root field.
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Portal OpenAPI schema
+https://www.ebi.ac.uk/ena/portal/api/api-docs
+
+Live study response field dictionary: names, descriptions and semantic types
+https://www.ebi.ac.uk/ena/portal/api/returnFields?result=study&format=json
+
+Official Portal API guide
+https://www.ebi.ac.uk/ena/portal/api/doc
+
+Official advanced-search programming guide
+https://ena-docs.readthedocs.io/en/latest/retrieval/programmatic-access/advanced-search.html
+
+Official advanced-search overview
+https://ena-docs.readthedocs.io/en/latest/retrieval/advanced-search.html
+
+DISCOVERY / FIELD-DISCOVERY REQUEST USED
+https://www.ebi.ac.uk/ena/portal/api/returnFields?result=study&format=json
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_PRJEB1094.json
+Record ID: PRJEB1094
+Title: Neutral genomic microevolution of a recently emerged pathogen, Salmonella enterica serovar Agona
+GET https://www.ebi.ac.uk/ena/portal/api/search?result=study&query=study_accession%3D%22PRJEB1094%22&format=json&limit=2&fields=all
+
+02_PRJNA398089.json
+Record ID: PRJNA398089
+Title: Longitudinal Multi’omics of the Human Microbiome in Inflammatory Bowel Disease
+GET https://www.ebi.ac.uk/ena/portal/api/search?result=study&query=study_accession%3D%22PRJNA398089%22&format=json&limit=2&fields=all
+
+03_PRJEB12899.json
+Record ID: PRJEB12899
+Title: Sequencing and comparative genomics of Rhynchosporium species: Rhynchosporium secalis 02CH4-6a.1
+GET https://www.ebi.ac.uk/ena/portal/api/search?result=study&query=study_accession%3D%22PRJEB12899%22&format=json&limit=2&fields=all
+
+04_PRJEB1787.json
+Record ID: PRJEB1787
+Title: Shotgun Sequencing of Tara Oceans DNA samples corresponding to size fractions for prokaryotes.
+GET https://www.ebi.ac.uk/ena/portal/api/search?result=study&query=study_accession%3D%22PRJEB1787%22&format=json&limit=2&fields=all
+
+05_PRJEB20.json
+Record ID: PRJEB20
+Title: investigate the corrleation of the diet type with the rumen microbiology
+GET https://www.ebi.ac.uk/ena/portal/api/search?result=study&query=study_accession%3D%22PRJEB20%22&format=json&limit=2&fields=all

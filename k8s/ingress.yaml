@@ -1,0 +1,30 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: search-readiness-evaluator
+  annotations:
+    kubernetes.io/ingress.class: nginx-traefik
+    cert-manager.io/cluster-issuer: letsencrypt-gateway
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
+
+spec:
+  ingressClassName: nginx-traefik
+
+  tls:
+    - hosts:
+        - search-readiness-evaluator.dyn.cloud.e-infra.cz
+      secretName: search-readiness-evaluator-dyn-cloud-e-infra-cz-tls
+
+  rules:
+    - host: search-readiness-evaluator.dyn.cloud.e-infra.cz
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: search-readiness-evaluator
+                port:
+                  number: 80

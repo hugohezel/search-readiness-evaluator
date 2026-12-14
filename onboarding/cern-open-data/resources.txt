@@ -1,0 +1,51 @@
+CERN Open Data — Particle physics
+Collected: 2026-11-18
+Metadata provider: CERN Open Data native record REST API
+Object level: Dataset release; collision or derived/simulated dataset
+Saved representation: Native JSON record envelope; domain-specific payload in metadata
+File listings: Inspect both metadata.files[] and metadata._file_indices[].files[].
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Native record metadata JSON Schema, draft-07
+https://opendata.cern.ch/schema/records/record-v1.0.0.json
+Note: Applies to response.metadata. The outer REST envelope is documented by the complete live examples.
+
+Official portal purpose, experiments and reuse context
+https://opendata.cern.ch/docs/about
+
+Official CMS research-data and analysis guide
+https://opendata.cern.ch/docs/cms-guide-for-research
+
+Official trigger terminology and dataset-selection context
+https://opendata.cern.ch/docs/cms-guide-trigger-system
+
+DISCOVERY REQUEST USED
+GET https://opendata.cern.ch/api/records/?q=type.primary%3ADataset&size=5
+
+SAVED SINGLE-RECORD REQUESTS
+Every file is an unchanged successful response body.
+
+01_cms_6004.json
+Record ID: 6004
+Title: /DoubleMuParked/Run2012B-22Jan2013-v1/AOD
+GET https://opendata.cern.ch/api/records/6004
+
+02_cms_13.json
+Record ID: 13
+Title: /ZeroBias/Run2010B-Apr21ReReco-v1/AOD
+GET https://opendata.cern.ch/api/records/13
+
+03_alice_1100.json
+Record ID: 1100
+Title: LHC2010b_pp_ESD_117222
+GET https://opendata.cern.ch/api/records/1100
+
+04_atlas_15005.json
+Record ID: 15005
+Title: ATLAS 13 TeV samples collection at least four leptons (electron or muon), for 2020 Open Data release
+GET https://opendata.cern.ch/api/records/15005
+
+05_lhcb_4900.json
+Record ID: 4900
+Title: Matter Antimatter Differences (B meson decays to three hadrons) - Data Files
+GET https://opendata.cern.ch/api/records/4900

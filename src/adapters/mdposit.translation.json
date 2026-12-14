@@ -1,0 +1,183 @@
+{
+  "$schema": "../searchability/translation.schema.json",
+  "repository": "mdposit",
+  "catalogue": "searchability-v1",
+  "registries": "core-v1",
+  "sources": [
+    "https://mdposit.mddbr.eu/api/rest/docs/swagger-ui-init.js",
+    "https://github.com/mmb-irb/MDDB-REST-API/blob/master/src/database/index.js",
+    "https://github.com/mmb-irb/MDDB-REST-API/blob/master/src/utils/project-formatter/index.js",
+    "https://mddb-workflow.readthedocs.io/en/latest/input.html",
+    "https://www.mongodb.com/docs/manual/reference/method/objectid/",
+    "https://www.wwpdb.org/documentation/pdb-id-extension-faq",
+    "https://www.uniprot.org/help/accession_numbers",
+    "https://www.inchi-trust.org/technical-faq/",
+    "https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003OC",
+    "https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A00405",
+    "https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003OP",
+    "https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003FR",
+    "https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A007KW"
+  ],
+  "bindings": {
+    "dataset_ids": [
+      {
+        "path": "accession",
+        "namespace": "mdposit_project",
+        "level": "object"
+      },
+      {
+        "path": "identifier",
+        "namespace": "mdposit_project",
+        "level": "object"
+      },
+      {
+        "path": "internalId",
+        "namespace": "mongodb_object_id",
+        "level": "object"
+      },
+      {
+        "path": "",
+        "fields": {
+          "value": "local",
+          "scope": "node"
+        },
+        "level": "object",
+        "if_any": ["local"]
+      }
+    ],
+    "titles": ["metadata.NAME"],
+    "descriptions": ["metadata.DESCRIPTION"],
+    "terms": [
+      "metadata.SYSKEYS[]",
+      "metadata.DOMAINS[]",
+      "metadata.PTM[]",
+      "metadata.MULTIMERIC[]",
+      "metadata.INTERACTIONS[].type",
+      "metadata.LIGANDNAMES[]",
+      "metadata.PDBIDS[]",
+      "metadata.REFERENCES[]",
+      "metadata.INCHIKEYS[]"
+    ],
+    "controlled_subjects": [],
+    "data_types": [
+      {
+        "path": "metadata.TYPE",
+        "maps": {
+          "value": {
+            "trajectory": "Molecular dynamics simulation trajectory",
+            "Trajectory": "Molecular dynamics simulation trajectory",
+            "ensemble": "Molecular conformational ensemble",
+            "Ensemble": "Molecular conformational ensemble"
+          }
+        }
+      }
+    ],
+    "representations": [
+      {
+        "path": "metadata.TYPE",
+        "maps": {
+          "value": {
+            "trajectory": "Time-ordered series of molecular coordinate frames",
+            "Trajectory": "Time-ordered series of molecular coordinate frames",
+            "ensemble": "Set of molecular coordinate frames representing independent conformations",
+            "Ensemble": "Set of molecular coordinate frames representing independent conformations"
+          }
+        }
+      }
+    ],
+    "files": [
+      {
+        "path": "files[]",
+        "complete": false
+      }
+    ],
+    "actors": [
+      {
+        "path": "metadata.AUTHORS[]",
+        "role": "Creator"
+      }
+    ],
+    "institutions": [
+      {
+        "path": "metadata.GROUPS[]",
+        "role": "Producer"
+      }
+    ],
+    "dates": [
+      {
+        "path": "updateDate",
+        "event": "update",
+        "parser": "iso"
+      }
+    ],
+    "entities": [
+      "metadata.REFERENCES[]",
+      "metadata.INCHIKEYS[]",
+      "metadata.LIGANDNAMES[]",
+      "metadata.INTERACTIONS[].agent_1",
+      "metadata.INTERACTIONS[].agent_2"
+    ],
+    "variables": [],
+    "spatial": [],
+    "temporal": [],
+    "production_items": [
+      {
+        "path": "",
+        "fields": {
+          "name": "metadata.METHOD"
+        },
+        "if_any": ["metadata.METHOD"],
+        "role": "simulation",
+        "scope": "Data in the selected simulation"
+      },
+      {
+        "path": "metadata",
+        "fields": {
+          "name": "PROGRAM"
+        },
+        "if_any": ["PROGRAM"],
+        "role": "simulation",
+        "scope": "Data in the selected simulation"
+      }
+    ],
+    "production_text": [],
+    "relations": [
+      {
+        "path": "metadata.PDBIDS[]",
+        "namespace": "pdb",
+        "predicate": "isDerivedFrom",
+        "direction": "dataset_to_target"
+      },
+      {
+        "path": "metadata.REFERENCES[]",
+        "namespace": "uniprot",
+        "predicate": "references",
+        "direction": "dataset_to_target"
+      },
+      {
+        "path": "metadata.COLLECTIONS[]",
+        "predicate": "isPartOf",
+        "direction": "dataset_to_target"
+      },
+      {
+        "path": "metadata.LINKS[]",
+        "fields": {
+          "target": "url",
+          "predicate": "name"
+        },
+        "namespace": "url",
+        "direction": "dataset_to_target",
+        "maps": {
+          "predicate": {
+            "Data source": "references",
+            "Paper": "references",
+            "Zenodo repository": "references",
+            "bioRxiv preprint": "references",
+            "ioChem-BD QM DFT geometry optimization and frequency analysis": "references",
+            "ioChem-BD QM Single-point energy calculation": "references"
+          }
+        }
+      }
+    ]
+  }
+}

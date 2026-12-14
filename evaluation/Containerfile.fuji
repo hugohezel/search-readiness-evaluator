@@ -1,0 +1,3 @@
+FROM ghcr.io/pangaea-data-publisher/fuji@sha256:1827d0caa7f58d631f72d023d53516a89a1702bb82311598b2a74cabd330e96a
+RUN python3 -m playwright install --with-deps --only-shell chromium \
+    && rm -rf /var/lib/apt/lists/*

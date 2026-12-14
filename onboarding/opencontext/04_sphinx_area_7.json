@@ -1,0 +1,3175 @@
+{
+    "@context": [
+        "https://opencontext.org/contexts/item.json",
+        "http://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "id": "https://opencontext.org/subjects/922dc987-1650-432b-81fc-5c9e333c8272",
+    "uuid": "922dc987-1650-432b-81fc-5c9e333c8272",
+    "slug": "101-unspecified-sphinx-area-7",
+    "label": "Unspecified Sphinx Area 7",
+    "category": "oc-gen:cat-area",
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "id": "#feature-1",
+            "geometry": {
+                "id": "#geo-geom-42320550-e6de-e53e-36fe-3be62a50713c",
+                "type": "Point",
+                "coordinates": [
+                    29.63101768493652,
+                    29.004310607910156
+                ]
+            },
+            "properties": {
+                "id": "#feature-props-1",
+                "href": "https://opencontext.org/subjects/922dc987-1650-432b-81fc-5c9e333c8272",
+                "type": "oc-gen:general-time-space",
+                "reference_type": "inferred",
+                "reference_uri": "https://opencontext.org/subjects/42320550-7bb3-4ca6-6b2f-2768d01b17e1",
+                "reference_label": "Giza",
+                "reference_slug": "55-giza",
+                "contained_in_region": true,
+                "location_region_note": "This point represents the center of the region containing this item.",
+                "location_precision_note": "Location data available with no intentional reduction in precision, and no documented estimates of precision or accuracy."
+            }
+        }
+    ],
+    "oc-gen:has-contexts": [
+        {
+            "id": "https://opencontext.org/subjects/2334627d-5db7-4ff8-b61c-49f51aaaf9f8",
+            "slug": "oc-africa",
+            "label": "Africa",
+            "type": "oc-gen:cat-region"
+        },
+        {
+            "id": "https://opencontext.org/subjects/a2257e54-3b4f-4da5-0e50-a428eceb47a2",
+            "slug": "egypt",
+            "label": "Egypt",
+            "type": "oc-gen:cat-region"
+        },
+        {
+            "id": "https://opencontext.org/subjects/42320550-7bb3-4ca6-6b2f-2768d01b17e1",
+            "slug": "55-giza",
+            "label": "Giza",
+            "type": "oc-gen:cat-region"
+        }
+    ],
+    "oc-gen:has-obs": [
+        {
+            "id": "#obs-oc-default-obs",
+            "label": "Main Observation",
+            "oc-pred:oc-gen-links": [
+                {
+                    "id": "https://opencontext.org/media/0c8763a5-5045-456b-b6b7-08d03b87ffca",
+                    "slug": "101-black-and-white-photo-02362",
+                    "label": "Black and White Photo 02362",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02362.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/299e6a1c-029e-4a22-ade0-7a4f3148db98",
+                    "slug": "101-black-and-white-photo-02363",
+                    "label": "Black and White Photo 02363",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02363.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2f505892-e14e-4027-a961-37c13565b062",
+                    "slug": "101-black-and-white-photo-02364",
+                    "label": "Black and White Photo 02364",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02364.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9f67a3d3-dbc8-4f50-bbe9-1fd3b7a44339",
+                    "slug": "101-black-and-white-photo-02365",
+                    "label": "Black and White Photo 02365",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02365.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/fda445fc-2e66-4986-b649-f425da8133a6",
+                    "slug": "101-black-and-white-photo-02366",
+                    "label": "Black and White Photo 02366",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02366.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f1ba2e88-faf9-4e7d-95d4-7634165989d9",
+                    "slug": "101-black-and-white-photo-02367",
+                    "label": "Black and White Photo 02367",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02367.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b0bc0dd1-c2f2-4327-9369-dc592570c852",
+                    "slug": "101-black-and-white-photo-02368",
+                    "label": "Black and White Photo 02368",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02368.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5f141082-e4fd-4177-9413-b2a10492d93f",
+                    "slug": "101-black-and-white-photo-02369",
+                    "label": "Black and White Photo 02369",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02369.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f05e0f1d-201f-4025-9095-f80b45c3eb83",
+                    "slug": "101-black-and-white-photo-02370",
+                    "label": "Black and White Photo 02370",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02370.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/52e689cb-e7ac-4714-bad2-9e7e3969adda",
+                    "slug": "101-black-and-white-photo-02371",
+                    "label": "Black and White Photo 02371",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02371.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e93227c7-ab53-4f31-983d-d092edc87798",
+                    "slug": "101-black-and-white-photo-02372",
+                    "label": "Black and White Photo 02372",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02372.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/368ecd02-29f2-4580-8ac8-ec5f1cffe14c",
+                    "slug": "101-black-and-white-photo-02373",
+                    "label": "Black and White Photo 02373",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02373.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/695df0cd-ed92-49d9-ac24-204a345af91e",
+                    "slug": "101-black-and-white-photo-02374",
+                    "label": "Black and White Photo 02374",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02374.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ac53d465-bfa1-404c-afdf-d247c2027f1a",
+                    "slug": "101-black-and-white-photo-02375",
+                    "label": "Black and White Photo 02375",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02375.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/cd65e938-4fff-461d-85a9-93779945698d",
+                    "slug": "101-black-and-white-photo-02376",
+                    "label": "Black and White Photo 02376",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02376.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0ab17c32-c086-4958-a22a-efc269ec1165",
+                    "slug": "101-black-and-white-photo-02377",
+                    "label": "Black and White Photo 02377",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02377.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ac07d307-44b1-4951-af25-cdd21143fbd6",
+                    "slug": "101-black-and-white-photo-02378",
+                    "label": "Black and White Photo 02378",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02378.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b11c47a7-329c-483a-b345-46e331053bd1",
+                    "slug": "101-black-and-white-photo-02379",
+                    "label": "Black and White Photo 02379",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02379.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f0f6a684-46be-4e9d-a24d-47e690fbb3fc",
+                    "slug": "101-black-and-white-photo-02380",
+                    "label": "Black and White Photo 02380",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02380.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/cecff79b-11e1-4622-8ac1-f1d14096fe7a",
+                    "slug": "101-black-and-white-photo-02381",
+                    "label": "Black and White Photo 02381",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02381.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3aa86277-9d02-4b1f-a81a-5733cb8e3550",
+                    "slug": "101-black-and-white-photo-02382",
+                    "label": "Black and White Photo 02382",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02382.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0ecc3cc3-1ce5-4f46-925b-89821b7132f7",
+                    "slug": "101-black-and-white-photo-02383",
+                    "label": "Black and White Photo 02383",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02383.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/46dd4212-2cf6-4eb3-9828-c3be479aac69",
+                    "slug": "101-black-and-white-photo-02384",
+                    "label": "Black and White Photo 02384",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02384.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4d308f82-59c5-4456-87a6-7d06cf9d40af",
+                    "slug": "101-black-and-white-photo-02385",
+                    "label": "Black and White Photo 02385",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02385.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/59420d10-0c55-4178-b4c6-a05bb0e58b22",
+                    "slug": "101-black-and-white-photo-02386",
+                    "label": "Black and White Photo 02386",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02386.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5a4e8128-f041-462d-97fe-ec48060a8e2e",
+                    "slug": "101-black-and-white-photo-02387",
+                    "label": "Black and White Photo 02387",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02387.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/03441cc8-cd37-4d55-b196-194d0c389343",
+                    "slug": "101-black-and-white-photo-02389",
+                    "label": "Black and White Photo 02389",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02389.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/24109590-6083-41ad-a9b4-f1a78a88de32",
+                    "slug": "101-black-and-white-photo-02390",
+                    "label": "Black and White Photo 02390",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02390.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1aee138a-f908-4c1c-9a35-8335fbc5e59c",
+                    "slug": "101-black-and-white-photo-02391",
+                    "label": "Black and White Photo 02391",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02391.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f6f70940-ad81-478d-ab2f-db4d35cc9fb3",
+                    "slug": "101-black-and-white-photo-02392",
+                    "label": "Black and White Photo 02392",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02392.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9b1311bf-326f-4d45-8d88-d11d28255a73",
+                    "slug": "101-black-and-white-photo-02393",
+                    "label": "Black and White Photo 02393",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02393.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/473241a2-8077-45b1-908b-da17c28f001f",
+                    "slug": "101-black-and-white-photo-02394",
+                    "label": "Black and White Photo 02394",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02394.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f4b2cf47-85eb-43d8-9e80-5e0cd16c2c80",
+                    "slug": "101-black-and-white-photo-02395",
+                    "label": "Black and White Photo 02395",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02395.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9a28e316-2089-446a-b86f-958db618e33f",
+                    "slug": "101-black-and-white-photo-02396",
+                    "label": "Black and White Photo 02396",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02396.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/97935fce-c12e-46d9-b2c0-d50c880ed65b",
+                    "slug": "101-black-and-white-photo-02397",
+                    "label": "Black and White Photo 02397",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02397.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/aff057e2-9690-4754-b723-324ba0182236",
+                    "slug": "101-black-and-white-photo-02398",
+                    "label": "Black and White Photo 02398",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02398.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a4c632b5-595a-415a-83c0-81cdf494e670",
+                    "slug": "101-black-and-white-photo-02399",
+                    "label": "Black and White Photo 02399",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02399.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0894226e-74a5-415b-bb1c-6ece42eb8e32",
+                    "slug": "101-black-and-white-photo-02400",
+                    "label": "Black and White Photo 02400",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02400.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/31049d09-1cf8-46e4-b614-16d0b19797e4",
+                    "slug": "101-black-and-white-photo-02401",
+                    "label": "Black and White Photo 02401",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02401.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/053d22d3-a6fc-48a4-8a8f-13f98788912b",
+                    "slug": "101-black-and-white-photo-02402",
+                    "label": "Black and White Photo 02402",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02402.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/52441f56-27d6-434a-9a54-ed92cf19f094",
+                    "slug": "101-black-and-white-photo-02403",
+                    "label": "Black and White Photo 02403",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02403.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3503f390-7840-42a0-8ca4-95afabc7eafc",
+                    "slug": "101-black-and-white-photo-02404",
+                    "label": "Black and White Photo 02404",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02404.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bd06037b-41ef-41b5-a5bb-b40aa46a6a66",
+                    "slug": "101-black-and-white-photo-02405",
+                    "label": "Black and White Photo 02405",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02405.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e52d288b-0c21-4496-a5d2-a15caff54514",
+                    "slug": "101-black-and-white-photo-02407",
+                    "label": "Black and White Photo 02407",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02407.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4a737334-fcb4-49bd-8c62-bab2d598a951",
+                    "slug": "101-black-and-white-photo-02408",
+                    "label": "Black and White Photo 02408",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02408.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/50587258-4dda-40f3-8746-56f8a65553de",
+                    "slug": "101-black-and-white-photo-02409",
+                    "label": "Black and White Photo 02409",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02409.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/54fa3269-1c1c-48b7-b3e1-fe7f849d225b",
+                    "slug": "101-black-and-white-photo-02410",
+                    "label": "Black and White Photo 02410",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02410.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e16ad094-6a3f-4a37-ab69-e366988c56fa",
+                    "slug": "101-black-and-white-photo-02411",
+                    "label": "Black and White Photo 02411",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02411.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/98d54611-0347-47b1-86c7-647bc7834e84",
+                    "slug": "101-black-and-white-photo-02412",
+                    "label": "Black and White Photo 02412",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02412.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/afc437ef-5dc4-4bdd-8951-d22d075cd8c6",
+                    "slug": "101-black-and-white-photo-02413",
+                    "label": "Black and White Photo 02413",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02413.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/edeb8723-52d7-43c2-87d9-17f8ae9b0714",
+                    "slug": "101-black-and-white-photo-02414",
+                    "label": "Black and White Photo 02414",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02414.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8d794e7a-4049-4e81-8815-a5af9109e329",
+                    "slug": "101-black-and-white-photo-02415",
+                    "label": "Black and White Photo 02415",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02415.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bf7ba741-18ea-4c4d-9610-94b534d658f4",
+                    "slug": "101-black-and-white-photo-02416",
+                    "label": "Black and White Photo 02416",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02416.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/374afd05-2dbd-4950-a1f8-cd2f8821969b",
+                    "slug": "101-black-and-white-photo-02417",
+                    "label": "Black and White Photo 02417",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02417.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/07c2a404-d6ff-41b0-aef5-8aa04de0da1d",
+                    "slug": "101-black-and-white-photo-02418",
+                    "label": "Black and White Photo 02418",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02418.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c6ec8ce4-db5e-4ac0-86dd-6827b3590f20",
+                    "slug": "101-black-and-white-photo-02420",
+                    "label": "Black and White Photo 02420",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02420.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a065d4e5-4fe1-4d29-ba3a-448b7b874ca1",
+                    "slug": "101-black-and-white-photo-02421",
+                    "label": "Black and White Photo 02421",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02421.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ffca9db7-e07a-4e38-b8e0-4bbe722fe1b2",
+                    "slug": "101-black-and-white-photo-02422",
+                    "label": "Black and White Photo 02422",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02422.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1a34d012-0ce2-4bf7-a2d9-9a4ddd85116e",
+                    "slug": "101-black-and-white-photo-02423",
+                    "label": "Black and White Photo 02423",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02423.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e9147ffd-273d-4b45-a2d6-674f5f2de1f2",
+                    "slug": "101-black-and-white-photo-02424",
+                    "label": "Black and White Photo 02424",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02424.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a173bc4d-c8e4-47c7-8122-eba1474f3a32",
+                    "slug": "101-black-and-white-photo-02425",
+                    "label": "Black and White Photo 02425",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02425.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0b6899cc-9917-48c7-935a-5cb32c595a89",
+                    "slug": "101-black-and-white-photo-02426",
+                    "label": "Black and White Photo 02426",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02426.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0f2c63d2-e8de-4d64-afad-99017e181002",
+                    "slug": "101-black-and-white-photo-02428",
+                    "label": "Black and White Photo 02428",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02428.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b562281c-b47c-4805-8eaa-dd15ceeff249",
+                    "slug": "101-black-and-white-photo-02429",
+                    "label": "Black and White Photo 02429",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02429.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c1f2c505-e7be-44fc-a5fc-7554cbdedf23",
+                    "slug": "101-black-and-white-photo-02430",
+                    "label": "Black and White Photo 02430",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02430.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/21c8e353-6ad2-4b34-bdf5-b41d5f5dcb08",
+                    "slug": "101-black-and-white-photo-02431",
+                    "label": "Black and White Photo 02431",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02431.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/812e2337-ff16-4883-879a-77692c6e9be6",
+                    "slug": "101-black-and-white-photo-02433",
+                    "label": "Black and White Photo 02433",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02433.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2b5d5dba-b07c-495c-9bf5-df49c8a2ac9e",
+                    "slug": "101-black-and-white-photo-02434",
+                    "label": "Black and White Photo 02434",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02434.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/93227c30-2f2b-45cb-b6cf-22cd3bc1dbec",
+                    "slug": "101-black-and-white-photo-02435",
+                    "label": "Black and White Photo 02435",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02435.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a0d204d0-d103-42c8-b3d4-7738b9060f4a",
+                    "slug": "101-black-and-white-photo-02436",
+                    "label": "Black and White Photo 02436",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02436.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7ca9e15b-b2ad-476f-9228-5a050164bda3",
+                    "slug": "101-black-and-white-photo-02437",
+                    "label": "Black and White Photo 02437",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02437.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/75c10f10-ecee-4bff-9d3c-ff292c850135",
+                    "slug": "101-black-and-white-photo-02438",
+                    "label": "Black and White Photo 02438",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02438.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/be6a0d36-f026-4820-a3eb-ff01f4501fd4",
+                    "slug": "101-black-and-white-photo-02439",
+                    "label": "Black and White Photo 02439",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02439.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9d5066fe-a7b4-4401-9fbc-86f4c15b47f3",
+                    "slug": "101-black-and-white-photo-02440",
+                    "label": "Black and White Photo 02440",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02440.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c3b8484f-8786-43a3-bfe3-54f8395cbf39",
+                    "slug": "101-black-and-white-photo-02441",
+                    "label": "Black and White Photo 02441",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02441.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/39fdcfa4-f531-47ed-8a87-505b7969b4e5",
+                    "slug": "101-black-and-white-photo-02442",
+                    "label": "Black and White Photo 02442",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02442.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f7682cda-9a07-4e0a-8a7c-a0c5feed94ab",
+                    "slug": "101-black-and-white-photo-02443",
+                    "label": "Black and White Photo 02443",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02443.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/74bcbdbb-e573-4fd0-9174-ee5889915bc3",
+                    "slug": "101-black-and-white-photo-02444",
+                    "label": "Black and White Photo 02444",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02444.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0702a59d-0de7-4527-aade-42097793cd86",
+                    "slug": "101-black-and-white-photo-02445",
+                    "label": "Black and White Photo 02445",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02445.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d8f8d167-ba3b-4e30-a21a-268f93c723c6",
+                    "slug": "101-black-and-white-photo-02446",
+                    "label": "Black and White Photo 02446",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02446.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/23e93b24-6137-425c-b842-a3866d997c7f",
+                    "slug": "101-black-and-white-photo-02447",
+                    "label": "Black and White Photo 02447",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02447.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1d2a289c-4dc7-47d4-abcc-03b07f079d06",
+                    "slug": "101-black-and-white-photo-02448",
+                    "label": "Black and White Photo 02448",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02448.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3d22147b-7b0f-40c4-96a8-91bfb6c6640d",
+                    "slug": "101-black-and-white-photo-02449",
+                    "label": "Black and White Photo 02449",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02449.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/618c95a6-ec75-4e13-b6ce-1457944588d9",
+                    "slug": "101-black-and-white-photo-02450",
+                    "label": "Black and White Photo 02450",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02450.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a8f28961-04a7-4ba5-9412-8a3743569bf2",
+                    "slug": "101-black-and-white-photo-02451",
+                    "label": "Black and White Photo 02451",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02451.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f0b4b8a4-5824-4c0a-be49-e8b5b16ec55b",
+                    "slug": "101-black-and-white-photo-02452",
+                    "label": "Black and White Photo 02452",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02452.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a3bd9fdb-13d9-42f7-a9cc-e2db97efc0fd",
+                    "slug": "101-black-and-white-photo-02453",
+                    "label": "Black and White Photo 02453",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02453.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/88d4f974-315c-4e13-b1d6-e5f100366318",
+                    "slug": "101-black-and-white-photo-02454",
+                    "label": "Black and White Photo 02454",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02454.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d0f8c086-6baf-409b-9b0c-978cab9a2c3e",
+                    "slug": "101-black-and-white-photo-02455",
+                    "label": "Black and White Photo 02455",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02455.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/15592f5d-9465-4abc-af1d-ef266ba8fcce",
+                    "slug": "101-black-and-white-photo-02456",
+                    "label": "Black and White Photo 02456",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02456.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f10d7325-eacf-45c5-86d1-44279e5746f2",
+                    "slug": "101-black-and-white-photo-02457",
+                    "label": "Black and White Photo 02457",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02457.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1bbc4cbe-42ad-4a22-a0c7-033dc730acbe",
+                    "slug": "101-black-and-white-photo-02458",
+                    "label": "Black and White Photo 02458",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02458.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5aa2425e-af2f-4cdd-abc5-b50390e9cb10",
+                    "slug": "101-black-and-white-photo-02459",
+                    "label": "Black and White Photo 02459",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02459.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/11e371fb-58b4-4fed-af06-bc211ad536ca",
+                    "slug": "101-black-and-white-photo-02460",
+                    "label": "Black and White Photo 02460",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02460.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/17aec8ac-2631-47f0-96f6-467fd365283f",
+                    "slug": "101-black-and-white-photo-02461",
+                    "label": "Black and White Photo 02461",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02461.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/adbb1ec5-af40-49bd-ad2f-0323a6ef60c1",
+                    "slug": "101-black-and-white-photo-02462",
+                    "label": "Black and White Photo 02462",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02462.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ca5b01d8-034c-47ba-b732-0dc0e5d06cf5",
+                    "slug": "101-black-and-white-photo-02463",
+                    "label": "Black and White Photo 02463",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02463.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/135214ff-6a10-42be-baf6-54896a97909b",
+                    "slug": "101-black-and-white-photo-02464",
+                    "label": "Black and White Photo 02464",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02464.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/af8e10f3-5808-44e9-9efd-69d91b76b105",
+                    "slug": "101-black-and-white-photo-02465",
+                    "label": "Black and White Photo 02465",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02465.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/037dbe10-aa83-4081-822c-2bf7c817b55d",
+                    "slug": "101-black-and-white-photo-02466",
+                    "label": "Black and White Photo 02466",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02466.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/603a9203-af11-4526-8354-ff1fc5926dbb",
+                    "slug": "101-black-and-white-photo-02467",
+                    "label": "Black and White Photo 02467",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02467.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c123d652-e890-40da-8796-92ccd271037a",
+                    "slug": "101-black-and-white-photo-02468",
+                    "label": "Black and White Photo 02468",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02468.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5f2a38eb-4ce6-4cb5-9175-6bf1cff419a8",
+                    "slug": "101-black-and-white-photo-02469",
+                    "label": "Black and White Photo 02469",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02469.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3b8704ac-e553-4bc8-b7f6-ee908c002500",
+                    "slug": "101-black-and-white-photo-02470",
+                    "label": "Black and White Photo 02470",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02470.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5fbd1bc8-162d-4cba-b021-c5aa69477d36",
+                    "slug": "101-black-and-white-photo-02471",
+                    "label": "Black and White Photo 02471",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02471.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2010574e-71f1-461e-bbdd-5943cd22342e",
+                    "slug": "101-black-and-white-photo-02472",
+                    "label": "Black and White Photo 02472",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02472.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/cbfa6b2c-1fdb-4ffb-9ca8-edc91731cee3",
+                    "slug": "101-black-and-white-photo-02473",
+                    "label": "Black and White Photo 02473",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02473.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4acc739e-9895-493c-a3cf-f566fecad568",
+                    "slug": "101-black-and-white-photo-02474",
+                    "label": "Black and White Photo 02474",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02474.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/55f07880-b4e0-4b3d-9ae3-54d7cc837b88",
+                    "slug": "101-black-and-white-photo-02475",
+                    "label": "Black and White Photo 02475",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02475.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0fc885cb-8f73-4f39-807b-993d4b4b9038",
+                    "slug": "101-black-and-white-photo-02476",
+                    "label": "Black and White Photo 02476",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02476.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a83a3251-adf3-45e5-b572-3176b479e8b1",
+                    "slug": "101-black-and-white-photo-02477",
+                    "label": "Black and White Photo 02477",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02477.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f48ac84d-1405-4a6a-83b7-5703e6090eb9",
+                    "slug": "101-black-and-white-photo-02478",
+                    "label": "Black and White Photo 02478",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02478.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/be21d02e-63df-44d2-b78c-bd7230a682c5",
+                    "slug": "101-black-and-white-photo-02479",
+                    "label": "Black and White Photo 02479",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02479.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/33ea9cb5-9a9a-4dd2-abfb-da15ec3632e0",
+                    "slug": "101-black-and-white-photo-02480",
+                    "label": "Black and White Photo 02480",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02480.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/61e81d40-0a87-4aad-8dfe-716991f76d04",
+                    "slug": "101-black-and-white-photo-02481",
+                    "label": "Black and White Photo 02481",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02481.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c55e95c8-e26f-4d04-922a-1e2a7666f4eb",
+                    "slug": "101-black-and-white-photo-02482",
+                    "label": "Black and White Photo 02482",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02482.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e914f527-139a-4c69-97a6-b869b186d310",
+                    "slug": "101-black-and-white-photo-02483",
+                    "label": "Black and White Photo 02483",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02483.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/273dbac6-339e-43d0-bf8b-e01ad9510e8e",
+                    "slug": "101-black-and-white-photo-02484",
+                    "label": "Black and White Photo 02484",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02484.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/72afb95b-c7d3-4c66-bbeb-53e1ae1b0e6d",
+                    "slug": "101-black-and-white-photo-02485",
+                    "label": "Black and White Photo 02485",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02485.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f99b91a6-cdeb-457f-99f8-ccc5d26042b7",
+                    "slug": "101-black-and-white-photo-02486",
+                    "label": "Black and White Photo 02486",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02486.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ca589e39-37c1-4430-83ea-6026a8983db8",
+                    "slug": "101-black-and-white-photo-02488",
+                    "label": "Black and White Photo 02488",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02488.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/52449056-664c-47a3-a316-fce2571eb154",
+                    "slug": "101-black-and-white-photo-02489",
+                    "label": "Black and White Photo 02489",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02489.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/76c25d55-627d-41e1-aff1-a85178e2b971",
+                    "slug": "101-black-and-white-photo-02490",
+                    "label": "Black and White Photo 02490",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02490.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9e10ff95-1ce9-478b-abe4-892c02d20760",
+                    "slug": "101-black-and-white-photo-02491",
+                    "label": "Black and White Photo 02491",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02491.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4ca4ba46-65f5-4a59-899c-1bdf50c0e33a",
+                    "slug": "101-black-and-white-photo-02492",
+                    "label": "Black and White Photo 02492",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02492.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d43ac16b-8e26-4894-a0b9-39a296cf4581",
+                    "slug": "101-black-and-white-photo-02493",
+                    "label": "Black and White Photo 02493",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02493.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a0b516cd-f22d-40bb-917f-e91e7b7c11ab",
+                    "slug": "101-black-and-white-photo-02494",
+                    "label": "Black and White Photo 02494",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02494.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c82696fb-2f98-4d2b-9669-0115d475b4ff",
+                    "slug": "101-black-and-white-photo-02495",
+                    "label": "Black and White Photo 02495",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02495.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1b7b1437-d509-4c83-b877-6140d2337f69",
+                    "slug": "101-black-and-white-photo-02496",
+                    "label": "Black and White Photo 02496",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02496.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/efa94448-1ed7-40df-ae28-168f508d8470",
+                    "slug": "101-black-and-white-photo-02497",
+                    "label": "Black and White Photo 02497",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02497.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a13b76da-ea00-4b03-8134-58f6f7359089",
+                    "slug": "101-black-and-white-photo-02498",
+                    "label": "Black and White Photo 02498",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02498.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6b6c1b64-8a8b-457e-9b87-faeb4119f6ad",
+                    "slug": "101-black-and-white-photo-02499",
+                    "label": "Black and White Photo 02499",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02499.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b2a45ed7-1782-4d99-9a92-d49c6bc04bd1",
+                    "slug": "101-black-and-white-photo-02500",
+                    "label": "Black and White Photo 02500",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02500.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/fb1d6dec-c341-40ad-ac16-ab8cb2f9be5e",
+                    "slug": "101-black-and-white-photo-02501",
+                    "label": "Black and White Photo 02501",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02501.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9c2d3aec-962f-4463-a0d5-9ecb436e3a9c",
+                    "slug": "101-black-and-white-photo-02502",
+                    "label": "Black and White Photo 02502",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02502.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1757236e-e3f8-4af1-93ec-b9f76f70b1a7",
+                    "slug": "101-black-and-white-photo-02503",
+                    "label": "Black and White Photo 02503",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02503.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a9aa3beb-bf72-4e61-8fab-30a7b424168c",
+                    "slug": "101-black-and-white-photo-02504",
+                    "label": "Black and White Photo 02504",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02504.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/35e72e65-af6e-41a1-939c-a7afc16e27f2",
+                    "slug": "101-black-and-white-photo-02505",
+                    "label": "Black and White Photo 02505",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02505.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/75b040f2-a6a5-4e9f-a886-9f668b59bcb5",
+                    "slug": "101-black-and-white-photo-02506",
+                    "label": "Black and White Photo 02506",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02506.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/70f823a8-96a9-460f-8987-2e0560c1e446",
+                    "slug": "101-black-and-white-photo-02507",
+                    "label": "Black and White Photo 02507",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02507.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/78bcf0e4-f7b4-41e8-8c1c-ee2dcf324456",
+                    "slug": "101-black-and-white-photo-02508",
+                    "label": "Black and White Photo 02508",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02508.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c991f36c-c86e-4cce-9eda-087a4d5f92a9",
+                    "slug": "101-black-and-white-photo-02509",
+                    "label": "Black and White Photo 02509",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02509.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1b3788df-6a7a-4a81-b3e3-481f4e77da37",
+                    "slug": "101-black-and-white-photo-02510",
+                    "label": "Black and White Photo 02510",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02510.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1ed36554-acbe-43b7-8317-39f2822ba4d1",
+                    "slug": "101-black-and-white-photo-02511",
+                    "label": "Black and White Photo 02511",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02511.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/50e61337-6cd5-4792-881b-3fdf0e5f007e",
+                    "slug": "101-black-and-white-photo-02512",
+                    "label": "Black and White Photo 02512",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02512.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6b4e012e-d866-460a-bb36-4b2fff8f1d97",
+                    "slug": "101-black-and-white-photo-02513",
+                    "label": "Black and White Photo 02513",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02513.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/03b28715-224f-4fdc-9bbc-a043c49844c4",
+                    "slug": "101-black-and-white-photo-02514",
+                    "label": "Black and White Photo 02514",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02514.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/013d7cc2-f280-44b1-8529-f834b4534e86",
+                    "slug": "101-black-and-white-photo-02515",
+                    "label": "Black and White Photo 02515",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02515.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e4e19be6-265f-42c4-8519-ce932816de24",
+                    "slug": "101-black-and-white-photo-02516",
+                    "label": "Black and White Photo 02516",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02516.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/aed1faa3-ae6f-4d7a-bf16-3d00229d40c9",
+                    "slug": "101-black-and-white-photo-02517",
+                    "label": "Black and White Photo 02517",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02517.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2ad49bc3-2d15-4d86-811e-92c4d3f3ce37",
+                    "slug": "101-black-and-white-photo-02518",
+                    "label": "Black and White Photo 02518",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02518.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/717fde7b-fc54-4c5b-bf8c-0900496c8996",
+                    "slug": "101-black-and-white-photo-02519",
+                    "label": "Black and White Photo 02519",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02519.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/080367e9-4914-4d03-9d4b-c71819c249b8",
+                    "slug": "101-black-and-white-photo-02520",
+                    "label": "Black and White Photo 02520",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02520.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2cd90de4-af76-49e7-91b9-260f74b34fe9",
+                    "slug": "101-black-and-white-photo-02521",
+                    "label": "Black and White Photo 02521",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02521.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0d418888-97f8-456e-b37e-3bb4c2ef4704",
+                    "slug": "101-black-and-white-photo-02522",
+                    "label": "Black and White Photo 02522",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02522.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7633ff97-0371-4a4c-b5ba-335a743f17c5",
+                    "slug": "101-black-and-white-photo-02523",
+                    "label": "Black and White Photo 02523",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02523.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c90e348b-4e60-4dba-990a-8756216c7ddd",
+                    "slug": "101-black-and-white-photo-02524",
+                    "label": "Black and White Photo 02524",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02524.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/99693853-de6e-4b7e-8021-6082354e766e",
+                    "slug": "101-black-and-white-photo-02525",
+                    "label": "Black and White Photo 02525",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02525.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/75d4699c-0b4b-4a81-a6ca-4f5262c01777",
+                    "slug": "101-black-and-white-photo-02526",
+                    "label": "Black and White Photo 02526",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02526.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/01ffbdde-80ea-4d55-9a5c-1706455777d7",
+                    "slug": "101-black-and-white-photo-02527",
+                    "label": "Black and White Photo 02527",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02527.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ac8bb1c3-5994-4640-bb64-d34d20f20eff",
+                    "slug": "101-black-and-white-photo-02528",
+                    "label": "Black and White Photo 02528",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02528.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7ffb5eed-d8d2-48b6-b85d-ce5f416a9628",
+                    "slug": "101-black-and-white-photo-02529",
+                    "label": "Black and White Photo 02529",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02529.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9a955db1-9b00-4090-8f96-eb7ceef845d7",
+                    "slug": "101-black-and-white-photo-02530",
+                    "label": "Black and White Photo 02530",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02530.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2e22dfca-ece9-41bd-9f43-c95d4962a1b9",
+                    "slug": "101-black-and-white-photo-02531",
+                    "label": "Black and White Photo 02531",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02531.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/757948fd-5b89-4f31-a804-28468eb20279",
+                    "slug": "101-black-and-white-photo-02532",
+                    "label": "Black and White Photo 02532",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02532.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6e39e636-466c-4941-80a2-5262530ea036",
+                    "slug": "101-black-and-white-photo-02533",
+                    "label": "Black and White Photo 02533",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02533.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c5f648ce-38e9-44b0-a19a-c28394fa138b",
+                    "slug": "101-black-and-white-photo-02534",
+                    "label": "Black and White Photo 02534",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02534.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/758de640-038d-419e-851b-d26cd1d5a69a",
+                    "slug": "101-black-and-white-photo-02535",
+                    "label": "Black and White Photo 02535",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02535.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d690de61-89d0-4804-8c92-fb3582d7eadb",
+                    "slug": "101-black-and-white-photo-02536",
+                    "label": "Black and White Photo 02536",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02536.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/17944883-4092-45ec-b701-398bad799cd1",
+                    "slug": "101-color-photo-021075",
+                    "label": "Color Photo 021075",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021075.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6ca7f8c5-372c-4f64-be46-d341f633a723",
+                    "slug": "101-color-photo-021076",
+                    "label": "Color Photo 021076",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021076.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d98775d6-be1c-4b69-ac8a-b818d2debb7f",
+                    "slug": "101-color-photo-021077",
+                    "label": "Color Photo 021077",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021077.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3a306eea-029d-4ed5-90d1-235794759666",
+                    "slug": "101-color-photo-021078",
+                    "label": "Color Photo 021078",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021078.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/daa4335b-810e-4233-93f0-0b200c1615ba",
+                    "slug": "101-color-photo-021079",
+                    "label": "Color Photo 021079",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021079.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/dedaa897-0d24-431d-ba0e-af2778cc315b",
+                    "slug": "101-color-photo-021080",
+                    "label": "Color Photo 021080",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021080.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/414023ee-0a19-4d18-bc6e-2c004dc00088",
+                    "slug": "101-color-photo-021081",
+                    "label": "Color Photo 021081",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021081.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f5578f8e-c044-4a85-8c7d-14176de6b3c1",
+                    "slug": "101-color-photo-021082",
+                    "label": "Color Photo 021082",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021082.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7df6eba4-601d-4ebe-a737-1b8659ae8b21",
+                    "slug": "101-color-photo-021083",
+                    "label": "Color Photo 021083",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021083.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a50c22c5-6c2b-4158-ae98-5975a10f70cd",
+                    "slug": "101-color-photo-021084",
+                    "label": "Color Photo 021084",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021084.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/67ed4930-ab06-40d4-88c7-1e829dfa8387",
+                    "slug": "101-color-photo-021085",
+                    "label": "Color Photo 021085",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021085.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/585378d2-29c4-4843-92aa-f171b92ae0a9",
+                    "slug": "101-color-photo-021086",
+                    "label": "Color Photo 021086",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021086.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/48169ef0-cd70-4313-9a36-1f3e7a61b348",
+                    "slug": "101-color-photo-021087",
+                    "label": "Color Photo 021087",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021087.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/76564145-a41e-49e5-9745-7a0d0ff1888e",
+                    "slug": "101-color-photo-021088",
+                    "label": "Color Photo 021088",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021088.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0f96cfe6-9428-42e5-b6bd-292ee7e20e5b",
+                    "slug": "101-color-photo-021089",
+                    "label": "Color Photo 021089",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021089.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/810751fd-5173-4950-a6d5-90da1977cb2f",
+                    "slug": "101-color-photo-021090",
+                    "label": "Color Photo 021090",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021090.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8beda341-6c95-4147-a6ce-deb2c2ad8185",
+                    "slug": "101-color-photo-021091",
+                    "label": "Color Photo 021091",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021091.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/98cdfc85-25f0-43e2-bfe6-7a06b10307d9",
+                    "slug": "101-color-photo-021092",
+                    "label": "Color Photo 021092",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021092.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/83ec4dc1-612a-4350-9339-ac32ac3b83de",
+                    "slug": "101-color-photo-021093",
+                    "label": "Color Photo 021093",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021093.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f0590354-a0ec-477e-8e85-cd043c8cfea0",
+                    "slug": "101-color-photo-021094",
+                    "label": "Color Photo 021094",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021094.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1da2891a-f4ba-41a5-b6bc-8547a71244f0",
+                    "slug": "101-color-photo-021095",
+                    "label": "Color Photo 021095",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021095.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3d00a9a6-1d38-4719-a37f-cdf20b52b4ba",
+                    "slug": "101-color-photo-021096",
+                    "label": "Color Photo 021096",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021096.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2ed00f79-b4dc-4854-a89d-fac90534712e",
+                    "slug": "101-color-photo-021097",
+                    "label": "Color Photo 021097",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021097.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b0ded213-f95b-4ea7-8c64-4c6062ec0eb2",
+                    "slug": "101-color-photo-021098",
+                    "label": "Color Photo 021098",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021098.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/028161b4-5fc0-470a-9256-4314e4f2f125",
+                    "slug": "101-color-photo-021099",
+                    "label": "Color Photo 021099",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021099.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9732eb2c-7b09-4374-a9d9-bee649e2004e",
+                    "slug": "101-color-photo-021100",
+                    "label": "Color Photo 021100",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021100.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4214e734-4393-46d8-be45-60590fc1a4ee",
+                    "slug": "101-color-photo-021101",
+                    "label": "Color Photo 021101",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021101.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/10a73d97-23c6-4a33-adf1-8b002df5c047",
+                    "slug": "101-color-photo-021102",
+                    "label": "Color Photo 021102",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021102.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2546ddd8-5d50-4813-b9b2-defb4405ee7b",
+                    "slug": "101-color-photo-021103",
+                    "label": "Color Photo 021103",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021103.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3530a432-3a7b-46f9-ae18-dc842c454a18",
+                    "slug": "101-color-photo-021104",
+                    "label": "Color Photo 021104",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021104.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8ee872db-e17a-4b41-b20f-78831a8242d8",
+                    "slug": "101-color-photo-021105",
+                    "label": "Color Photo 021105",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021105.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/21f0f1a8-ae47-4e84-982a-efe8236c8eee",
+                    "slug": "101-color-photo-021106",
+                    "label": "Color Photo 021106",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021106.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2c4d47ed-ae45-42bb-9c66-675ab385eb7f",
+                    "slug": "101-color-photo-021107",
+                    "label": "Color Photo 021107",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021107.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e1652aed-4ae4-467f-b31a-db39cb8444bb",
+                    "slug": "101-color-photo-021108",
+                    "label": "Color Photo 021108",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021108.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/35f808f5-08ac-4791-917a-eb226a6fa60c",
+                    "slug": "101-color-photo-021109",
+                    "label": "Color Photo 021109",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021109.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bf4d1386-9b1e-4e30-9437-b00a5f8e78d7",
+                    "slug": "101-color-photo-021110",
+                    "label": "Color Photo 021110",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021110.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/74905e75-f848-4e28-9ee6-c3f98022fcf7",
+                    "slug": "101-color-photo-021111",
+                    "label": "Color Photo 021111",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021111.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5c182fce-466d-41b2-866b-9573a23ac939",
+                    "slug": "101-color-photo-021112",
+                    "label": "Color Photo 021112",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021112.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a8a44f7a-c75d-4fe9-8fd2-5a37023b8323",
+                    "slug": "101-color-photo-021113",
+                    "label": "Color Photo 021113",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021113.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ec463a3f-2c83-4fb9-8a75-8a3e4c615083",
+                    "slug": "101-color-photo-021114",
+                    "label": "Color Photo 021114",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021114.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/23720a48-9974-47c1-9c5e-30874035f7d6",
+                    "slug": "101-color-photo-021115",
+                    "label": "Color Photo 021115",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021115.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/56d365a5-1917-4190-b10a-c119148df502",
+                    "slug": "101-color-photo-021116",
+                    "label": "Color Photo 021116",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021116.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a0aa0b34-7850-41d0-b05d-d0d2f4cb7ea1",
+                    "slug": "101-color-photo-021117",
+                    "label": "Color Photo 021117",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021117.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/df519a71-6160-49ae-8d03-f44a3b4bbf4e",
+                    "slug": "101-color-photo-021118",
+                    "label": "Color Photo 021118",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021118.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/78ddc3ed-b2a6-472d-b019-fa5cd56f4082",
+                    "slug": "101-color-photo-021119",
+                    "label": "Color Photo 021119",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021119.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/98507450-936d-4fd7-b918-843ebedc5e0d",
+                    "slug": "101-color-photo-021120",
+                    "label": "Color Photo 021120",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021120.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/054211ca-0b13-40fe-b319-82f0e2646fde",
+                    "slug": "101-color-photo-021121",
+                    "label": "Color Photo 021121",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021121.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2744e7c7-bc68-40a4-a4f4-66d826c02eee",
+                    "slug": "101-color-photo-021122",
+                    "label": "Color Photo 021122",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021122.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/24d94cbd-ff71-414f-b68f-81b3cc1d274c",
+                    "slug": "101-color-photo-021123",
+                    "label": "Color Photo 021123",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021123.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/055e25a5-7bda-44d2-9608-963ddd3f5984",
+                    "slug": "101-color-photo-021124",
+                    "label": "Color Photo 021124",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021124.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f494ca90-e997-4e10-937b-6433da56c0f8",
+                    "slug": "101-color-photo-021125",
+                    "label": "Color Photo 021125",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021125.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/15f901da-0493-4253-9ab4-eb2ace4aa42c",
+                    "slug": "101-color-photo-021126",
+                    "label": "Color Photo 021126",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021126.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1d029312-7fe1-4beb-aac8-d695e3eaf641",
+                    "slug": "101-color-photo-021127",
+                    "label": "Color Photo 021127",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021127.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ba06812f-c1f7-494a-ab62-f5f2be9683e7",
+                    "slug": "101-color-photo-021128",
+                    "label": "Color Photo 021128",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021128.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8b75e1ae-2b01-49d3-9d97-d04114d1d3cb",
+                    "slug": "101-color-photo-021129",
+                    "label": "Color Photo 021129",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021129.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d70d64fb-0702-4472-ab8f-bc25f16750dd",
+                    "slug": "101-color-photo-021130",
+                    "label": "Color Photo 021130",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021130.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/51d1fdb9-7542-45b4-b746-8d0f81c554c9",
+                    "slug": "101-color-photo-021131",
+                    "label": "Color Photo 021131",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021131.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/dd1a9f0d-8c38-4925-bfbe-dea1d7c56acd",
+                    "slug": "101-color-photo-021132",
+                    "label": "Color Photo 021132",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021132.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ecd411b1-d476-4a9c-bee9-c0e3b26bed9c",
+                    "slug": "101-color-photo-021133",
+                    "label": "Color Photo 021133",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021133.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/911dca28-e09d-42c7-ac42-3f73a9663f3b",
+                    "slug": "101-color-photo-021134",
+                    "label": "Color Photo 021134",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021134.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1cdb082a-6bc8-41aa-a108-3dde7059c9f9",
+                    "slug": "101-color-photo-021135",
+                    "label": "Color Photo 021135",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021135.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/31f31d16-a885-4944-9ec5-61921d2d8eba",
+                    "slug": "101-color-photo-021136",
+                    "label": "Color Photo 021136",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021136.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4d4d4b1c-0b6d-46aa-9732-90afecd1dbc6",
+                    "slug": "101-color-photo-021137",
+                    "label": "Color Photo 021137",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021137.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c89a9b64-6909-45ec-9561-3fdb26287d57",
+                    "slug": "101-color-photo-021138",
+                    "label": "Color Photo 021138",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021138.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0f7a5f10-9f47-4593-b0f5-dc2f5bf20345",
+                    "slug": "101-color-photo-021139",
+                    "label": "Color Photo 021139",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021139.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e73af672-dc3b-4fd4-8e15-a54a17238265",
+                    "slug": "101-color-photo-021140",
+                    "label": "Color Photo 021140",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021140.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f63b1de0-45fb-4c02-9081-c12e135b046e",
+                    "slug": "101-color-photo-021141",
+                    "label": "Color Photo 021141",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021141.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2b6c2e53-2c35-48de-8d67-876522faffb2",
+                    "slug": "101-color-photo-021142",
+                    "label": "Color Photo 021142",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021142.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f1264ef4-a831-4593-8943-740a6cd4e504",
+                    "slug": "101-color-photo-021143",
+                    "label": "Color Photo 021143",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021143.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4e3f512e-ece7-42b6-be64-ff439b9e1850",
+                    "slug": "101-color-photo-021144",
+                    "label": "Color Photo 021144",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021144.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3d33fb70-e4a9-4de3-adac-c0f952fe17b3",
+                    "slug": "101-color-photo-021145",
+                    "label": "Color Photo 021145",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021145.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/78f2adc9-31f2-44af-86cb-bbf61dd8cac1",
+                    "slug": "101-color-photo-021146",
+                    "label": "Color Photo 021146",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021146.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/278a1459-284a-4a34-bc3f-04ae595f2152",
+                    "slug": "101-color-photo-021147",
+                    "label": "Color Photo 021147",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021147.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1fbe3db2-6d61-4fab-9b9e-a18d03357c4c",
+                    "slug": "101-color-photo-021148",
+                    "label": "Color Photo 021148",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021148.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/84bb4257-b5b2-4675-80e3-8ac21279d3bc",
+                    "slug": "101-color-photo-021149",
+                    "label": "Color Photo 021149",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021149.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c12ae41e-200e-40bb-bae1-cf280b8e9808",
+                    "slug": "101-color-photo-021150",
+                    "label": "Color Photo 021150",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021150.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/20d9cbc3-7b17-4e1e-a03f-a456c99c9cd1",
+                    "slug": "101-color-photo-021151",
+                    "label": "Color Photo 021151",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021151.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1ed11204-b50d-4ed0-bfc6-980dfb229774",
+                    "slug": "101-color-photo-021152",
+                    "label": "Color Photo 021152",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021152.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/60dd7a2f-e678-4da2-87f3-cba23645922e",
+                    "slug": "101-color-photo-021153",
+                    "label": "Color Photo 021153",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021153.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0c8405e9-94e7-48a7-8642-fbd6f7195074",
+                    "slug": "101-color-photo-021154",
+                    "label": "Color Photo 021154",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021154.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d21e8309-bdd7-4dc5-a68e-8e1b50ac2ead",
+                    "slug": "101-color-photo-021155",
+                    "label": "Color Photo 021155",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021155.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e1940c07-502e-4f3d-92f1-5eed9044dc25",
+                    "slug": "101-color-photo-021156",
+                    "label": "Color Photo 021156",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021156.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7a8f7f8e-e7b5-4e40-929f-d9cc08ff5b23",
+                    "slug": "101-color-photo-021157",
+                    "label": "Color Photo 021157",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021157.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/03a40dc4-b6b0-4f00-a09c-10370d94438c",
+                    "slug": "101-color-photo-021158",
+                    "label": "Color Photo 021158",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021158.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d4d70131-cb1f-45f0-a7a1-4f0cbd86518b",
+                    "slug": "101-color-photo-021159",
+                    "label": "Color Photo 021159",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021159.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a2462590-b6c8-4963-8e58-97f32e8f71d7",
+                    "slug": "101-color-photo-021160",
+                    "label": "Color Photo 021160",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021160.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ffe15f8c-b09b-497a-b08d-b3f1f24a1a20",
+                    "slug": "101-color-photo-021161",
+                    "label": "Color Photo 021161",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021161.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0058441e-6968-4215-b09a-03c067b4f5fc",
+                    "slug": "101-color-photo-021162",
+                    "label": "Color Photo 021162",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021162.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/44b964df-448c-468b-be9c-f824b62bfa4f",
+                    "slug": "101-color-photo-021163",
+                    "label": "Color Photo 021163",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021163.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/81832413-262f-46de-8045-d671e49253d9",
+                    "slug": "101-color-photo-021164",
+                    "label": "Color Photo 021164",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021164.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/899d5b11-f046-406f-a91a-12ed5c61539b",
+                    "slug": "101-color-photo-021165",
+                    "label": "Color Photo 021165",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021165.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f67f4fc5-a628-4bce-bda5-6b31b03d6488",
+                    "slug": "101-color-photo-021166",
+                    "label": "Color Photo 021166",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021166.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8af7583a-2bf0-4f74-90ba-0109955b75ba",
+                    "slug": "101-color-photo-021167",
+                    "label": "Color Photo 021167",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021167.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/447af756-1e62-4edf-9d67-fdc79c06799c",
+                    "slug": "101-color-photo-021168",
+                    "label": "Color Photo 021168",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021168.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bb552247-c4b3-4031-b30e-51c6703db14d",
+                    "slug": "101-color-photo-021169",
+                    "label": "Color Photo 021169",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021169.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/be684640-5890-495a-9cd1-ce18bd2124df",
+                    "slug": "101-color-photo-021170",
+                    "label": "Color Photo 021170",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021170.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4d290744-a0f9-40d5-b65a-025b62a88343",
+                    "slug": "101-color-photo-021171",
+                    "label": "Color Photo 021171",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021171.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bbfb13ab-24a3-4889-8166-852404c7aaf1",
+                    "slug": "101-color-photo-021172",
+                    "label": "Color Photo 021172",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021172.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9195a9be-c3a8-4015-a740-06159a05ffa8",
+                    "slug": "101-color-photo-021173",
+                    "label": "Color Photo 021173",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021173.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/31960d71-da33-4e17-9a84-f1e47a1e7aad",
+                    "slug": "101-color-photo-021174",
+                    "label": "Color Photo 021174",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021174.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9f48c862-01f3-47ff-84cf-1029fe2acf57",
+                    "slug": "101-color-photo-021175",
+                    "label": "Color Photo 021175",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021175.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e8ee1170-9f0d-4099-a036-301cc5a5b766",
+                    "slug": "101-color-photo-021176",
+                    "label": "Color Photo 021176",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021176.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b862d3cb-d9b5-4aa3-bb1f-f026993eb687",
+                    "slug": "101-color-photo-021177",
+                    "label": "Color Photo 021177",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021177.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7ceb8e18-09d3-43e2-bf57-394f1a423cce",
+                    "slug": "101-color-photo-021178",
+                    "label": "Color Photo 021178",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021178.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/41d9d5d0-6c7e-49cd-b17c-5f0141965108",
+                    "slug": "101-color-photo-021179",
+                    "label": "Color Photo 021179",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021179.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9718d76e-2182-42e0-b9d6-ccddbd1790c6",
+                    "slug": "101-color-photo-021180",
+                    "label": "Color Photo 021180",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021180.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6587d807-07d9-46e3-882c-d50dc56d0024",
+                    "slug": "101-color-photo-021181",
+                    "label": "Color Photo 021181",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021181.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3ecf2ddd-940e-4143-a3c3-b00985d8f90d",
+                    "slug": "101-color-photo-021182",
+                    "label": "Color Photo 021182",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021182.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8d44380e-2a40-4185-8df8-1323ad75a151",
+                    "slug": "101-color-photo-021183",
+                    "label": "Color Photo 021183",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021183.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/cfae39bd-d710-46dc-8ec6-326285f665f5",
+                    "slug": "101-color-photo-021184",
+                    "label": "Color Photo 021184",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021184.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/29c06748-5380-43ce-a996-c48f52641553",
+                    "slug": "101-color-photo-021185",
+                    "label": "Color Photo 021185",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021185.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/134eaabf-ce13-4c35-b191-3e68926fd5e5",
+                    "slug": "101-color-photo-021186",
+                    "label": "Color Photo 021186",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021186.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7519d76e-261f-4786-9ba6-c7835d3a416f",
+                    "slug": "101-color-photo-021187",
+                    "label": "Color Photo 021187",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021187.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/aeabc859-a210-478c-9c7c-a0628c8ef2f3",
+                    "slug": "101-color-photo-021188",
+                    "label": "Color Photo 021188",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021188.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1f369d75-6d68-4691-90e7-ae273b8e4648",
+                    "slug": "101-color-photo-021189",
+                    "label": "Color Photo 021189",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021189.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5fcc1949-3bfd-4fef-95cd-8727400b84c5",
+                    "slug": "101-color-photo-021190",
+                    "label": "Color Photo 021190",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021190.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4e80e592-eb3b-493a-b262-545222a8d8d7",
+                    "slug": "101-color-photo-021191",
+                    "label": "Color Photo 021191",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021191.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/dc9adbfa-59d6-47ae-8bf4-b113b2d8806f",
+                    "slug": "101-color-photo-021192",
+                    "label": "Color Photo 021192",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021192.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/90011d88-4f07-4b42-82f8-3b87c9dbb82a",
+                    "slug": "101-color-photo-021193",
+                    "label": "Color Photo 021193",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021193.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a143729d-87a3-4168-a7b4-8ec652766608",
+                    "slug": "101-color-photo-021194",
+                    "label": "Color Photo 021194",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021194.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b3ffdac0-13c1-4251-ba20-8e03d743befe",
+                    "slug": "101-color-photo-021195",
+                    "label": "Color Photo 021195",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021195.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1faecd7a-e78b-4b2b-b616-67a9eeb01841",
+                    "slug": "101-color-photo-021196",
+                    "label": "Color Photo 021196",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021196.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e5b45d22-eeb1-435c-ab89-6407417db1b2",
+                    "slug": "101-color-photo-021197",
+                    "label": "Color Photo 021197",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021197.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0ebf64ba-4ab7-4394-86ee-0d6cd29d7fc4",
+                    "slug": "101-color-photo-021198",
+                    "label": "Color Photo 021198",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021198.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/53e01a1e-9c16-4fde-aa3b-0e7f9654a02b",
+                    "slug": "101-color-photo-021199",
+                    "label": "Color Photo 021199",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021199.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b1aa5efb-0d6c-4847-b932-ea08fbe93fc3",
+                    "slug": "101-color-photo-021200",
+                    "label": "Color Photo 021200",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021200.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/44dee867-65ba-4ab8-afb1-4fda2cefb884",
+                    "slug": "101-color-photo-021201",
+                    "label": "Color Photo 021201",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021201.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d08f5f1d-060f-4795-ad86-10c95fc7c197",
+                    "slug": "101-color-photo-021202",
+                    "label": "Color Photo 021202",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021202.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/31326e2b-8602-4622-a4ba-73f53445327a",
+                    "slug": "101-color-photo-021203",
+                    "label": "Color Photo 021203",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021203.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8311b8d7-f558-4168-8387-c87209348bb1",
+                    "slug": "101-color-photo-021204",
+                    "label": "Color Photo 021204",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021204.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4e3b5e66-c21f-49bb-b2d9-74180d56e4bb",
+                    "slug": "101-color-photo-021205",
+                    "label": "Color Photo 021205",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021205.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e57f64e6-cfc9-4ce2-b04a-976cf46ffb84",
+                    "slug": "101-color-photo-021206",
+                    "label": "Color Photo 021206",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021206.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f3ec5195-3fdb-4e7e-a9e2-8e1d9eb8c931",
+                    "slug": "101-color-photo-021207",
+                    "label": "Color Photo 021207",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021207.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8d009417-5319-4cb1-ae5f-f5f634f9f02b",
+                    "slug": "101-color-photo-021208",
+                    "label": "Color Photo 021208",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021208.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ec52452f-f6c0-4aec-af08-36aaeb2923ee",
+                    "slug": "101-color-photo-021209",
+                    "label": "Color Photo 021209",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021209.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/fc75b576-568a-4bc3-8d31-b87c640229f1",
+                    "slug": "101-color-photo-021210",
+                    "label": "Color Photo 021210",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021210.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5a44564a-2ce5-4af1-b7ed-2dbe3c3faa3b",
+                    "slug": "101-color-photo-021211",
+                    "label": "Color Photo 021211",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021211.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4813a5db-c533-4f7d-aa2a-9cb8eece7de2",
+                    "slug": "101-color-photo-021212",
+                    "label": "Color Photo 021212",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021212.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d17ed9d1-e3a9-4c53-95d0-41e2eec0dbf5",
+                    "slug": "101-color-photo-021213",
+                    "label": "Color Photo 021213",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021213.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/acfa8519-1b07-4ade-9920-514dfba70d07",
+                    "slug": "101-color-photo-021214",
+                    "label": "Color Photo 021214",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021214.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/23ddddbf-ed9a-4196-8e40-2c9b9c8113cb",
+                    "slug": "101-color-photo-021215",
+                    "label": "Color Photo 021215",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021215.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/09022fb2-12a9-4c0a-87c1-4f653aeb15b5",
+                    "slug": "101-color-photo-021216",
+                    "label": "Color Photo 021216",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021216.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/eab770c0-6f4c-4d0c-89f9-7b7b54a0d66c",
+                    "slug": "101-color-photo-021217",
+                    "label": "Color Photo 021217",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021217.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/373bd2c3-891c-4981-8db3-7a5212af5ed6",
+                    "slug": "101-color-photo-021218",
+                    "label": "Color Photo 021218",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021218.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8dd64f68-4a9e-4be0-a47d-0bf593b0d408",
+                    "slug": "101-color-photo-021219",
+                    "label": "Color Photo 021219",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021219.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/7be50dfa-630d-492b-8840-56324baf9940",
+                    "slug": "101-color-photo-021220",
+                    "label": "Color Photo 021220",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021220.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0a3d78b3-72f8-4606-a692-50f26ca88d80",
+                    "slug": "101-color-photo-021221",
+                    "label": "Color Photo 021221",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021221.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2973bad3-f7f9-4f5e-bd88-2ff45f9e9563",
+                    "slug": "101-color-photo-021222",
+                    "label": "Color Photo 021222",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021222.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/280f42e7-1c36-4693-a501-c88ca82cec04",
+                    "slug": "101-color-photo-021223",
+                    "label": "Color Photo 021223",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021223.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/72417d8f-fe28-40bc-a5b0-7a660072ede4",
+                    "slug": "101-color-photo-021224",
+                    "label": "Color Photo 021224",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021224.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ba1f6e29-835c-434b-b3d6-dc74fd7b6820",
+                    "slug": "101-color-photo-021225",
+                    "label": "Color Photo 021225",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021225.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0ed42bce-87ee-40fb-92b6-be1834160053",
+                    "slug": "101-color-photo-021226",
+                    "label": "Color Photo 021226",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021226.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/44f38916-8023-4c32-9c7b-54d74e6cecc3",
+                    "slug": "101-color-photo-021227",
+                    "label": "Color Photo 021227",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021227.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c9beb808-308a-4b0f-8a96-a0e063695932",
+                    "slug": "101-color-photo-021228",
+                    "label": "Color Photo 021228",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021228.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a23672b6-7060-474f-bea5-efe58d499223",
+                    "slug": "101-color-photo-021229",
+                    "label": "Color Photo 021229",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021229.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8854f216-8055-49bd-8aec-fe58ac62542d",
+                    "slug": "101-color-photo-021230",
+                    "label": "Color Photo 021230",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021230.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5c4efcba-e794-4fde-8830-743f73b90bab",
+                    "slug": "101-color-photo-021231",
+                    "label": "Color Photo 021231",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021231.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bc63aeb7-66a2-46ef-b688-ff39b7644c67",
+                    "slug": "101-color-photo-021232",
+                    "label": "Color Photo 021232",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021232.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/844eb994-a7fd-425c-b166-539d1498b8b7",
+                    "slug": "101-color-photo-021233",
+                    "label": "Color Photo 021233",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021233.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/728dc9ea-12e8-4de1-9ea9-58e6dc3f519d",
+                    "slug": "101-color-photo-021234",
+                    "label": "Color Photo 021234",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021234.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3ba4d33a-a179-4e0c-9a7a-ab2897ee8b31",
+                    "slug": "101-color-photo-021235",
+                    "label": "Color Photo 021235",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021235.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/dc5d4872-02c2-4807-8f3d-a7fe78229ccf",
+                    "slug": "101-color-photo-021236",
+                    "label": "Color Photo 021236",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021236.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a9dd0a45-a479-411c-a586-37cd22802b70",
+                    "slug": "101-color-photo-021237",
+                    "label": "Color Photo 021237",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021237.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8839a3ae-6d91-428a-b626-4e1d9d30f40e",
+                    "slug": "101-color-photo-021238",
+                    "label": "Color Photo 021238",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021238.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/576c6781-805e-43dc-9308-88265bf6faa3",
+                    "slug": "101-color-photo-021239",
+                    "label": "Color Photo 021239",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021239.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/45b1c759-52bc-4cc2-9954-9e52af5a1598",
+                    "slug": "101-color-photo-021240",
+                    "label": "Color Photo 021240",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021240.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/18db9071-1b90-42ac-8c13-7bb1df679322",
+                    "slug": "101-color-photo-021241",
+                    "label": "Color Photo 021241",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021241.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/95c7fa63-a8db-4b20-8972-615dc55c5cbb",
+                    "slug": "101-color-photo-021242",
+                    "label": "Color Photo 021242",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021242.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bd3eea7a-4ad0-4fec-9ec1-255e6a586245",
+                    "slug": "101-color-photo-021243",
+                    "label": "Color Photo 021243",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021243.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e022fddf-d435-4f62-be72-33b2b5e7569a",
+                    "slug": "101-color-photo-021245",
+                    "label": "Color Photo 021245",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021245.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c08e1ea7-d8cb-461f-8f1e-b348ebe9dcf2",
+                    "slug": "101-color-photo-021246",
+                    "label": "Color Photo 021246",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021246.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ae54d389-5550-46dc-be4f-1b4d82f9e339",
+                    "slug": "101-color-photo-021247",
+                    "label": "Color Photo 021247",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021247.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a8bbdbad-7b01-42bb-b570-2dfb6600da92",
+                    "slug": "101-color-photo-021248",
+                    "label": "Color Photo 021248",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021248.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/50f72f78-95c3-4d09-b453-09b5c96a2ca1",
+                    "slug": "101-color-photo-021249",
+                    "label": "Color Photo 021249",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021249.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0ed9df32-e660-4a40-b605-1b42074580e8",
+                    "slug": "101-color-photo-021250",
+                    "label": "Color Photo 021250",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021250.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5a53cd8f-2f91-46ff-a613-9b9721aba8ed",
+                    "slug": "101-color-photo-021251",
+                    "label": "Color Photo 021251",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021251.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/52202b49-d6a8-4a0a-919d-b0fca54a8765",
+                    "slug": "101-color-photo-021252",
+                    "label": "Color Photo 021252",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021252.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9c8f49ef-1403-4099-93f4-d778776b7ab1",
+                    "slug": "101-color-photo-021253",
+                    "label": "Color Photo 021253",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021253.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3db7a92e-e628-483e-a4de-41249d9709fd",
+                    "slug": "101-color-photo-021254",
+                    "label": "Color Photo 021254",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021254.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3dbcc423-80e2-4d49-a7bf-1199de3e84fb",
+                    "slug": "101-color-photo-021255",
+                    "label": "Color Photo 021255",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021255.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/dfa877ac-cdef-48c5-a475-1e609b23a0c9",
+                    "slug": "101-color-photo-021256",
+                    "label": "Color Photo 021256",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021256.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ed1ebd9a-a09f-4695-aaad-88bbe5ed80c1",
+                    "slug": "101-color-photo-021257",
+                    "label": "Color Photo 021257",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021257.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ad864d7a-2e08-4204-8118-ea873337846b",
+                    "slug": "101-color-photo-021258",
+                    "label": "Color Photo 021258",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021258.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1385d54d-e991-439a-90e9-c24dbda3f781",
+                    "slug": "101-color-photo-021259",
+                    "label": "Color Photo 021259",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021259.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0e7a2ae0-f842-4244-acf2-2961786e9ccc",
+                    "slug": "101-color-photo-021260",
+                    "label": "Color Photo 021260",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021260.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8e5c1f7f-8a36-4bee-a03e-714c4c23c31b",
+                    "slug": "101-color-photo-021261",
+                    "label": "Color Photo 021261",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021261.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f0f8ff13-3ad6-4c1c-bfa6-f6aec333cdd4",
+                    "slug": "101-color-photo-021262",
+                    "label": "Color Photo 021262",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021262.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2b0bbb83-b4ec-4b00-a818-28e98028125d",
+                    "slug": "101-color-photo-021263",
+                    "label": "Color Photo 021263",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021263.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/168bd662-4c3d-437b-9941-261113e8060d",
+                    "slug": "101-color-photo-021264",
+                    "label": "Color Photo 021264",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021264.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d257eeaf-d71c-4823-a780-13ed3df3cddb",
+                    "slug": "101-color-photo-021265",
+                    "label": "Color Photo 021265",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021265.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/23c30627-4510-4da1-b953-4be8e88b5254",
+                    "slug": "101-color-photo-021266",
+                    "label": "Color Photo 021266",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021266.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/62431d55-5304-49a7-86db-51f3d35b55d4",
+                    "slug": "101-color-photo-021267",
+                    "label": "Color Photo 021267",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021267.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ebad637a-2b26-4c8c-b498-39301a58694f",
+                    "slug": "101-color-photo-021268",
+                    "label": "Color Photo 021268",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021268.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/9088dc76-7546-4e74-ac53-aecd637b0140",
+                    "slug": "101-color-photo-021269",
+                    "label": "Color Photo 021269",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021269.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/72d07cd0-8cb2-4851-9284-28f84159239b",
+                    "slug": "101-color-photo-021270",
+                    "label": "Color Photo 021270",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021270.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/46215c55-6d5b-4eda-a3ff-d784eef4b6c7",
+                    "slug": "101-color-photo-021271",
+                    "label": "Color Photo 021271",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021271.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3af4c1d2-a015-46c7-a33f-bb650baa47b7",
+                    "slug": "101-color-photo-021272",
+                    "label": "Color Photo 021272",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021272.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d500e9cf-efb7-4d19-88f2-dc6eeb269324",
+                    "slug": "101-color-photo-021273",
+                    "label": "Color Photo 021273",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021273.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b85ab514-c882-432a-8870-f5414b98ceb1",
+                    "slug": "101-color-photo-021274",
+                    "label": "Color Photo 021274",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021274.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b734c554-92c4-415b-a739-45e42a0e3165",
+                    "slug": "101-color-photo-021275",
+                    "label": "Color Photo 021275",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021275.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4521d2f4-6846-4e48-a251-33a77c574dab",
+                    "slug": "101-color-photo-021276",
+                    "label": "Color Photo 021276",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021276.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0d38e2ef-3f6f-4121-8ddb-67c921d1d299",
+                    "slug": "101-color-photo-021277",
+                    "label": "Color Photo 021277",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021277.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/77e28ac8-6213-4fcb-be49-2eebddc03ef7",
+                    "slug": "101-color-photo-021278",
+                    "label": "Color Photo 021278",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021278.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/84255290-56de-406b-9411-ce181dee425b",
+                    "slug": "101-color-photo-021279",
+                    "label": "Color Photo 021279",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021279.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2da8f34f-29f9-4396-a5e5-73b6e99b9a48",
+                    "slug": "101-color-photo-021280",
+                    "label": "Color Photo 021280",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021280.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5004f28f-af89-4b15-b09f-4f4ef319f3cf",
+                    "slug": "101-color-photo-021281",
+                    "label": "Color Photo 021281",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021281.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a65c602c-4a9b-495a-9a1d-cf792610964b",
+                    "slug": "101-color-photo-021282",
+                    "label": "Color Photo 021282",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021282.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/95569771-7b33-4c0d-8ee9-55b8e30b8e0b",
+                    "slug": "101-color-photo-021283",
+                    "label": "Color Photo 021283",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021283.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6b3dc44d-af89-4b3d-ac5f-cae9de32b8d6",
+                    "slug": "101-color-photo-021284",
+                    "label": "Color Photo 021284",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021284.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4c636de9-7f9c-4e8f-98c3-a1749dd19976",
+                    "slug": "101-color-photo-021285",
+                    "label": "Color Photo 021285",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021285.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bc62ed77-da35-483f-b9e8-f80fc4aa27b5",
+                    "slug": "101-color-photo-021286",
+                    "label": "Color Photo 021286",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021286.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/88f85fbc-e773-4892-93f9-8ef1dffc6a7e",
+                    "slug": "101-color-photo-021287",
+                    "label": "Color Photo 021287",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021287.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ea654b03-3293-48db-95ba-9daca87b7f47",
+                    "slug": "101-color-photo-021288",
+                    "label": "Color Photo 021288",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021288.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0cfa311d-fa53-4e6d-b9f9-1c3faa571a2d",
+                    "slug": "101-color-photo-021289",
+                    "label": "Color Photo 021289",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021289.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b6572e8a-5bb6-4cda-9aac-9f06be17b906",
+                    "slug": "101-color-photo-021290",
+                    "label": "Color Photo 021290",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021290.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1b0b253c-b041-4304-98fb-ca887fbcd511",
+                    "slug": "101-color-photo-021291",
+                    "label": "Color Photo 021291",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021291.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c1141aec-371e-409e-8222-5f2796a0b39d",
+                    "slug": "101-color-photo-021292",
+                    "label": "Color Photo 021292",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021292.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0f500102-ef5b-4c9d-b729-2a18f9a3a4ef",
+                    "slug": "101-color-photo-021293",
+                    "label": "Color Photo 021293",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021293.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/8085dd64-6129-45ff-8711-d429ba41e213",
+                    "slug": "101-color-photo-021294",
+                    "label": "Color Photo 021294",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021294.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3b970363-d38a-4980-8bb8-bfcfea02483a",
+                    "slug": "101-color-photo-021295",
+                    "label": "Color Photo 021295",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021295.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/4779aa25-b0fa-420e-807c-1c69bab8ed57",
+                    "slug": "101-color-photo-021296",
+                    "label": "Color Photo 021296",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021296.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/1a3586a8-ce1f-4ded-a6e9-e079e72f4606",
+                    "slug": "101-color-photo-021297",
+                    "label": "Color Photo 021297",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021297.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0e3f92f5-bd99-4bd7-b67f-c7690a0f4a25",
+                    "slug": "101-color-photo-021298",
+                    "label": "Color Photo 021298",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021298.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b31dcd6a-dbd3-4f5a-aa7b-7641c8ab6346",
+                    "slug": "101-color-photo-021299",
+                    "label": "Color Photo 021299",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021299.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/fcc56978-7a3c-47d9-a7ac-d2f48ce94b60",
+                    "slug": "101-color-photo-021300",
+                    "label": "Color Photo 021300",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021300.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/20677a30-2cea-4c37-9dbe-cb978cf85757",
+                    "slug": "101-color-photo-021301",
+                    "label": "Color Photo 021301",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021301.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/b41b51da-aaf1-496e-82f7-8d7c4f8203f4",
+                    "slug": "101-color-photo-021302",
+                    "label": "Color Photo 021302",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021302.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d2fdd10f-1403-49fb-9ba9-d9707803f632",
+                    "slug": "101-color-photo-021303",
+                    "label": "Color Photo 021303",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021303.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/85a9b794-059b-44d3-8010-adb6a30a4666",
+                    "slug": "101-color-photo-021304",
+                    "label": "Color Photo 021304",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021304.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/edae49c9-4443-474d-9a40-591523a68f7c",
+                    "slug": "101-color-photo-021305",
+                    "label": "Color Photo 021305",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021305.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/041fedb8-9ccf-48a3-a9ef-ad877331482e",
+                    "slug": "101-color-photo-021306",
+                    "label": "Color Photo 021306",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021306.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2406ebb4-8985-4faf-84e1-2e68d799c160",
+                    "slug": "101-color-photo-021307",
+                    "label": "Color Photo 021307",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021307.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/193c588a-8499-4e3f-99cd-ba439f6e59c6",
+                    "slug": "101-color-photo-021308",
+                    "label": "Color Photo 021308",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021308.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/13efcc26-5e24-4c30-a6c1-f11ff7ee3763",
+                    "slug": "101-color-photo-021309",
+                    "label": "Color Photo 021309",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021309.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/d2a374b3-5f59-4d60-b41b-cf1c86b779db",
+                    "slug": "101-color-photo-021310",
+                    "label": "Color Photo 021310",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021310.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/eeccefbf-aa87-431d-8891-31e6965219e2",
+                    "slug": "101-color-photo-021311",
+                    "label": "Color Photo 021311",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021311.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/f4c94d10-2c36-4d26-853b-c1254369a91a",
+                    "slug": "101-color-photo-021312",
+                    "label": "Color Photo 021312",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021312.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/c379c6f9-4e27-4e20-8060-ab5ae69697c7",
+                    "slug": "101-color-photo-021313",
+                    "label": "Color Photo 021313",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021313.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/ad29ed6c-eb5f-4109-a499-eaa41e3c81a8",
+                    "slug": "101-color-photo-021314",
+                    "label": "Color Photo 021314",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021314.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/409ec0f4-343f-4a9d-a658-c8c50895ccf5",
+                    "slug": "101-color-photo-021315",
+                    "label": "Color Photo 021315",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021315.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/0c58ea81-c41d-4beb-ae9a-70ef688ca97e",
+                    "slug": "101-color-photo-021316",
+                    "label": "Color Photo 021316",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021316.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/70b88047-0361-45db-b4a5-58ee68760e9b",
+                    "slug": "101-color-photo-021317",
+                    "label": "Color Photo 021317",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021317.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/5388f9a3-6e77-4b3f-8231-417d0af89fcd",
+                    "slug": "101-color-photo-021318",
+                    "label": "Color Photo 021318",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021318.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/3e830f22-7ff0-45f5-a7f6-23ca8818603f",
+                    "slug": "101-color-photo-021319",
+                    "label": "Color Photo 021319",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021319.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/95335daa-c102-4caa-a36a-910b1fd1502c",
+                    "slug": "101-color-photo-021320",
+                    "label": "Color Photo 021320",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021320.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/e7f266f0-b3f9-4412-baeb-3f5610725f08",
+                    "slug": "101-color-photo-021321",
+                    "label": "Color Photo 021321",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021321.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/2efca657-6872-4433-bfa5-eccc058f8861",
+                    "slug": "101-color-photo-021322",
+                    "label": "Color Photo 021322",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021322.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/a1d4f11c-601b-42fe-9a90-efac5217057f",
+                    "slug": "101-color-photo-021323",
+                    "label": "Color Photo 021323",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021323.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/652c6467-023d-43c9-89bb-dc6bdb0479e0",
+                    "slug": "101-color-photo-021324",
+                    "label": "Color Photo 021324",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021324.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/803b303d-b2a0-4075-b6ef-7b96d573750c",
+                    "slug": "101-color-photo-021325",
+                    "label": "Color Photo 021325",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/Color-Photos/021325.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/bb0af427-e024-441e-b789-70ea5f507ea9",
+                    "slug": "101-black-and-white-photo-02406",
+                    "label": "Black and White Photo 02406",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02406.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/215b3be9-6678-42e4-ba1a-5d934e9ff468",
+                    "slug": "101-black-and-white-photo-02419",
+                    "label": "Black and White Photo 02419",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02419.jpg"
+                },
+                {
+                    "id": "https://opencontext.org/media/6c39d10f-7423-4cac-a91d-4634ac9faef8",
+                    "slug": "101-black-and-white-photo-02432",
+                    "label": "Black and White Photo 02432",
+                    "type": "oc-gen:image",
+                    "oc-gen:thumbnail-uri": "https://artiraq.org/static/opencontext/giza-sphinx/thumbs/BW-Photos/bw02432.jpg"
+                }
+            ],
+            "oc-pred:101-note": [
+                {
+                    "@en": "Items associated with this location currently lack more specific spatial information and can only be broadly related to the Giza Plateau."
+                }
+            ]
+        }
+    ],
+    "dc-terms:title": "Unspecified Sphinx Area 7 from Africa/Egypt/Giza",
+    "dc-terms:issued": "2017-12-23",
+    "dc-terms:modified": "2021-11-30",
+    "dc-terms:hasPart": [
+        {
+            "id": "https://doi.org/10.5281/zenodo.1255128",
+            "slug": "doi-10-5281-zenodo-1255128",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (1) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1256271",
+            "slug": "doi-10-5281-zenodo-1256271",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (2) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1257999",
+            "slug": "doi-10-5281-zenodo-1257999",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (3) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1439449",
+            "slug": "doi-10-5281-zenodo-1439449",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (4) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1441587",
+            "slug": "doi-10-5281-zenodo-1441587",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (5) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1442408",
+            "slug": "doi-10-5281-zenodo-1442408",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (6) from Open Context]"
+        },
+        {
+            "id": "https://doi.org/10.5281/zenodo.1297086",
+            "slug": "doi-10-5281-zenodo-1297086",
+            "label": "ARCE Sphinx Project 1979-1983 Archive [Aggregated Media Files (7) from Open Context]"
+        }
+    ],
+    "dc-terms:creator": [
+        {
+            "id": "https://opencontext.org/persons/89a27d8d-c2b5-46c3-8088-5c0842106433",
+            "slug": "101-mark-lehner",
+            "label": "Mark Lehner",
+            "type": "https://xmlns.com/foaf/spec/#term_Person"
+        },
+        {
+            "id": "https://opencontext.org/persons/2d511d42-1d44-4215-b01a-eeee6a24552a",
+            "slug": "101-megan-flowers",
+            "label": "Megan Flowers",
+            "type": "https://xmlns.com/foaf/spec/#term_Person"
+        },
+        {
+            "id": "https://opencontext.org/persons/18a2a63f-a75f-4049-9f1c-97e0b3f4b445",
+            "slug": "101-rebekah-miracle",
+            "label": "Rebekah Miracle",
+            "type": "https://xmlns.com/foaf/spec/#term_Person"
+        }
+    ],
+    "dc-terms:contributor": [
+        {
+            "id": "https://opencontext.org/persons/89a27d8d-c2b5-46c3-8088-5c0842106433",
+            "slug": "101-mark-lehner",
+            "label": "Mark Lehner",
+            "type": "https://xmlns.com/foaf/spec/#term_Person"
+        }
+    ],
+    "dc-terms:isReferencedBy": [
+        {
+            "id": "https://doi.org/10.5281/zenodo.1203620",
+            "slug": "doi-10-5281-zenodo-1203620",
+            "label": "The Archaeology of an Image: The Great Sphinx of Giza. By Mark Lehner (1991), archived in Zenodo"
+        }
+    ],
+    "dc-terms:references": [
+        {
+            "id": "https://doi.org/10.5281/zenodo.1203620",
+            "slug": "doi-10-5281-zenodo-1203620",
+            "label": "The Archaeology of an Image: The Great Sphinx of Giza. By Mark Lehner (1991), archived in Zenodo"
+        }
+    ],
+    "dc-terms:spatial": [
+        {
+            "id": "https://pleiades.stoa.org/places/442962448",
+            "slug": "pleiades-p-442962448",
+            "label": "Giza"
+        }
+    ],
+    "dc-terms:subject": [
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh85006507",
+            "slug": "loc-sh-sh85006507",
+            "label": "Archaeology"
+        },
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh85041367",
+            "slug": "loc-sh-sh85041367",
+            "label": "Egyptology"
+        },
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh85041263",
+            "slug": "loc-sh-sh85041263",
+            "label": "Egypt--Antiquities"
+        },
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh95005527",
+            "slug": "loc-sh-sh95005527",
+            "label": "Great Sphinx (Egypt)"
+        },
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh85046105",
+            "slug": "loc-sh-sh85046105",
+            "label": "Excavations (Archaeology)"
+        },
+        {
+            "id": "https://id.loc.gov/authorities/subjects/sh2002006219",
+            "slug": "loc-sh-sh2002006219",
+            "label": "Antiquities--Collection and preservation"
+        }
+    ],
+    "dc-terms:temporal": [
+        {
+            "id": "https://n2t.net/ark:/99152/p0qk76z92f9",
+            "slug": "periodo-p0qk76z92f9",
+            "label": "Old Kingdom"
+        },
+        {
+            "id": "https://n2t.net/ark:/99152/p0qk76zvjkw",
+            "slug": "periodo-p0qk76zvjkw",
+            "label": "New Kingdom"
+        }
+    ],
+    "dc-terms:isPartOf": [
+        {
+            "id": "https://opencontext.org/projects/141e814a-ba2d-4560-879f-80f1afb019e9",
+            "slug": "101-arce-sphinx-project-1979-1983-archive",
+            "label": "ARCE Sphinx Project 1979-1983 Archive"
+        }
+    ],
+    "dc-terms:license": [
+        {
+            "id": "https://creativecommons.org/licenses/by/4.0",
+            "slug": "cc-by-4",
+            "label": "Attribution 4.0 International (CC BY 4.0)"
+        }
+    ],
+    "dc-terms:identifier": [
+        "https://n2t.net/ark:/28722/k2j391d2s"
+    ]
+}

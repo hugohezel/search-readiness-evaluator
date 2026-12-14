@@ -1,0 +1,52 @@
+MetaboLights — Experimental metabolomics
+Collected: 2026-11-18
+Metadata provider: EMBL-EBI MetaboLights native study API
+Object level: Public study, containing one ISA study in an ISA investigation
+Saved representation: JSON envelope with mtblsStudy, isaInvestigation and validation; investigation_only=true
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official API documentation UI
+https://www.ebi.ac.uk/metabolights/ws/api/spec.html
+
+Official OpenAPI document, including GET /studies/{study_id}
+https://www.ebi.ac.uk/metabolights/ws/api/spec.json
+Note: Endpoint schema is available; detailed 200 response model is not declared.
+
+ISA-JSON schemas and field definitions
+https://isa-specs.readthedocs.io/en/latest/isajson.html
+
+Pinned official ISA investigation JSON Schema
+https://raw.githubusercontent.com/ISA-tools/isa-api/ba8f3b8cdf89ddfedcff533b37724b761e047cd4/isatools/resources/schemas/isa_model_version_1_0_schemas/core/investigation_schema.json
+Note: For the contained ISA model, not the full MetaboLights response envelope.
+
+Pinned official ISA study JSON Schema
+https://raw.githubusercontent.com/ISA-tools/isa-api/ba8f3b8cdf89ddfedcff533b37724b761e047cd4/isatools/resources/schemas/isa_model_version_1_0_schemas/core/study_schema.json
+Note: For the contained ISA model, not the full MetaboLights response envelope.
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_MTBLS1.json
+Record ID: MTBLS1
+Title: A metabolomic study of urinary changes in type 2 diabetes in human compared to the control group
+GET https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS1?investigation_only=true
+
+02_MTBLS2.json
+Record ID: MTBLS2
+Title: Comparative LC/MS-based profiling of silver nitrate-treated Arabidopsis thaliana leaves of wild-type and cyp79B2 cyp79B3 double knockout plants
+GET https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS2?investigation_only=true
+
+03_MTBLS3.json
+Record ID: MTBLS3
+Title: A metabolomic strategy defines the regulation of lipid content and global metabolism by Δ9 desaturases in Caenorhabditis elegans
+GET https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS3?investigation_only=true
+
+04_MTBLS4.json
+Record ID: MTBLS4
+Title: High-resolution extracted ion chromatography, a new tool for metabolomics and lipidomics using a second-generation orbitrap mass spectrometer
+GET https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS4?investigation_only=true
+
+05_MTBLS10000.json
+Record ID: MTBLS10000
+Title: Molecular mechanisms of growth differences in large yellow croaker: Metabolomic and metagenomic analyses
+GET https://www.ebi.ac.uk/metabolights/ws/studies/MTBLS10000?investigation_only=true

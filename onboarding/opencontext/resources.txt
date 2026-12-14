@@ -1,0 +1,44 @@
+Open Context — Field archaeology
+Collected: 2026-11-18
+Metadata provider: Open Context native item API
+Object level: Archaeological subject record; individual context, structure or locus
+Saved representation: Native item GeoJSON-LD; project-specific observation predicates remain intact
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official query and item API structure and field semantics
+https://opencontext.org/about/services
+
+Item response JSON-LD context
+https://opencontext.org/contexts/item.json
+Note: A semantic context, not a complete validation JSON Schema.
+
+DISCOVERY / FIELD-DISCOVERY REQUEST USED
+https://opencontext.org/query/.json?type=subjects&response=metadata,uri-meta&rows=10&sort=descriptiveness--asc
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_structure_15124.json
+Record ID: https://opencontext.org/subjects/2e6ae459-b713-4ef7-bf10-a89619fd13eb
+Title: Struct. 15124
+GET https://opencontext.org/subjects/2e6ae459-b713-4ef7-bf10-a89619fd13eb.json
+
+02_square_8k02.json
+Record ID: https://opencontext.org/subjects/6db25699-99c6-4bf2-8fa7-852b16a9aa38
+Title: Square 8K02
+GET https://opencontext.org/subjects/6db25699-99c6-4bf2-8fa7-852b16a9aa38.json
+
+03_space_11237.json
+Record ID: https://opencontext.org/subjects/e5f446c4-00e7-4919-b853-33342cdd0a2f
+Title: Space 11237
+GET https://opencontext.org/subjects/e5f446c4-00e7-4919-b853-33342cdd0a2f.json
+
+04_sphinx_area_7.json
+Record ID: https://opencontext.org/subjects/922dc987-1650-432b-81fc-5c9e333c8272
+Title: Unspecified Sphinx Area 7
+GET https://opencontext.org/subjects/922dc987-1650-432b-81fc-5c9e333c8272.json
+
+05_locus_b_8k11_009.json
+Record ID: https://opencontext.org/subjects/19e335e2-90a1-1031-8c0d-2a9904099ef5
+Title: Locus B-8K11-009
+GET https://opencontext.org/subjects/19e335e2-90a1-1031-8c0d-2a9904099ef5.json

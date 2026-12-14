@@ -1,0 +1,82 @@
+MDposit — Global catalogue of the Molecular Dynamics Data Bank (MDDB)
+Collected: 2026-11-29
+Metadata provider: MDposit global REST API
+Object level: One published simulation project in the federation
+Saved representation: GET /api/rest/v2/projects/{projectAccessionOrID}, default JSON (raw=false)
+
+The response is a single object. Its accession identifies the project in the
+global catalogue. The node field gives the hosting node's alias, and local is
+the accession on that node. The global node directory resolves each alias.
+
+The default response combines project metadata, files and analyses with those
+of the selected simulation. The mds array lists the simulations in the project.
+The samples include a conformational ensemble and trajectories with multiple replicas.
+
+DOCUMENTATION AND RESPONSE SCHEMA
+Global portal
+https://mdposit.mddbr.eu/#/
+
+Global REST API documentation
+https://mdposit.mddbr.eu/api/rest/docs/
+
+Deployed OpenAPI 3.0.2 document, saved locally as description.yml.
+The YAML contains the swaggerDoc object served by the global Swagger UI.
+https://mdposit.mddbr.eu/api/rest/docs/swagger-ui-init.js
+
+The detail endpoint declares components.schemas.ProjectMD as the response and
+components.schemas.ProjectMetadata for its metadata field. The sample bodies
+also show the global fields node, local and posited. The projectsFilter argument
+documents node and posited. The server definition selects v2 by default.
+
+Shared upstream OpenAPI template
+https://raw.githubusercontent.com/mmb-irb/MDDB-REST-API/master/src/docs/description.yml
+
+Federated node directory with aliases, names and API locations
+GET https://mdposit.mddbr.eu/api/rest/v2/nodes
+
+DISCOVERY REQUESTS USED
+Ensemble search and project lists filtered by contributing node
+GET https://mdposit.mddbr.eu/api/rest/v2/projects?search=GluA3&filter=type%3Deq%3D%27ensemble%27&limit=4
+GET https://mdposit.mddbr.eu/api/rest/v2/projects?filter=node%3Deq%3D%27oxf%27&limit=3
+GET https://mdposit.mddbr.eu/api/rest/v2/projects?filter=node%3Deq%3D%27cin%27&limit=3
+GET https://mdposit.mddbr.eu/api/rest/v2/projects?filter=node%3Deq%3D%27inr%27&limit=3
+GET https://mdposit.mddbr.eu/api/rest/v2/projects?filter=node%3Deq%3D%27jsc%27&limit=3
+
+SAVED SINGLE-RECORD REQUESTS
+Each file is the unchanged body of the corresponding global GET request.
+The v1 detail requests returned identical bodies for these five accessions on the collection date.
+
+01_MD-A003OC.json
+Record ID: MD-A003OC
+Title: GluA3 NTD dimer walker 1 out of 4
+Node: mmb (IRB Barcelona, MMB)
+Local accession: A0202
+GET https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003OC
+
+02_MD-A00405.json
+Record ID: MD-A00405
+Title: Coarse-grained simulation of TOC-P complex
+Node: oxf (Oxford University)
+Local accession: A0123
+GET https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A00405
+
+03_MD-A003OP.json
+Record ID: MD-A003OP
+Title: MDBind 4dpy
+Node: cin (Cineca)
+Local accession: A046U
+GET https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003OP
+
+04_MD-A003FR.json
+Record ID: MD-A003FR
+Title: Dynarepo 4FZV
+Node: inr (Inria)
+Local accession: A00CK
+GET https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A003FR
+
+05_MD-A007KW.json
+Record ID: MD-A007KW
+Title: MD simulations of DNMT1 and its disease-associated mutations - A554V
+Node: jsc (JSC)
+Local accession: A047N
+GET https://mdposit.mddbr.eu/api/rest/v2/projects/MD-A007KW

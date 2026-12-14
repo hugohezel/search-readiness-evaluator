@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: search-readiness-evaluator
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: search-readiness-evaluator
+
+  template:
+    metadata:
+      labels:
+        app: search-readiness-evaluator
+      annotations:
+        deployment-run: "DEPLOYMENT_RUN_PLACEHOLDER"
+
+    spec:
+      securityContext:
+        runAsUser: 1000
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+
+      containers:
+        - name: search-readiness-evaluator
+          image: IMAGE_PLACEHOLDER
+
+          envFrom:
+            - configMapRef:
+                name: search-readiness-evaluator-llm-config
+            - secretRef:
+                name: search-readiness-evaluator-llm-secret
+
+          ports:
+            - containerPort: 8080
+
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi

@@ -1,0 +1,46 @@
+PANGAEA — Oceanography and geosciences
+Collected: 2026-11-18
+Metadata provider: PANGAEA native DOI metadata export
+Object level: DOI-identified dataset
+Saved representation: Native metadata_jsonld export using Schema.org and Croissant terms
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official DOI retrieval, metadata formats and content negotiation
+https://wiki.pangaea.de/wiki/Data_Access_and_Reuse
+
+Dataset response vocabulary and property definitions
+https://schema.org/Dataset
+
+Measured-variable/PropertyValue model
+https://schema.org/PropertyValue
+
+Croissant specification for the declared conformsTo vocabulary
+https://docs.mlcommons.org/croissant/docs/croissant-spec.html
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_PANGAEA_841672.json
+Record ID: 10.1594/PANGAEA.841672
+Title: Last Interglacial synthesis of high-latitude temperature: temperature anomalies and associated errors for 4 time slices
+GET https://doi.pangaea.de/10.1594/PANGAEA.841672?format=metadata_jsonld
+
+02_PANGAEA_887159.json
+Record ID: 10.1594/PANGAEA.887159
+Title: XRF Calcium/Titanium ratios from core TN057-21
+GET https://doi.pangaea.de/10.1594/PANGAEA.887159?format=metadata_jsonld
+
+03_PANGAEA_941445.json
+Record ID: 10.1594/PANGAEA.941445
+Title: Analysis of KP peat core from the Kampar Peninsula, Riau, Sumatra Indonesia
+GET https://doi.pangaea.de/10.1594/PANGAEA.941445?format=metadata_jsonld
+
+04_PANGAEA_804876.json
+Record ID: 10.1594/PANGAEA.804876
+Title: Tropical climate and vegetation simulations during the Heinrich event 1 using an Earth System Model of Intermediate Complexity (EMIC) - the University of Victoria Earth System-Climate Model (UVic ESCM)
+GET https://doi.pangaea.de/10.1594/PANGAEA.804876?format=metadata_jsonld
+
+05_PANGAEA_339110.json
+Record ID: 10.1594/PANGAEA.339110
+Title: Audio record of a 'singing iceberg' from the Weddell Sea, Antarctica
+GET https://doi.pangaea.de/10.1594/PANGAEA.339110?format=metadata_jsonld

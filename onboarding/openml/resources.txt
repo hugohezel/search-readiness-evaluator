@@ -1,0 +1,43 @@
+OpenML — Empirical machine learning
+Collected: 2026-11-18
+Metadata provider: OpenML native dataset-description API
+Object level: Dataset version identified by a numeric OpenML data ID
+Saved representation: Native JSON singleton with data_set_description
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official OpenAPI response schema: GET /data/{id}, Data_data_set_description
+https://raw.githubusercontent.com/openml/OpenML/2ed4472e38e4cd1d49adb8eae952e4450f2e37a1/openapi/swagger.json
+
+Official REST API documentation
+https://docs.openml.org/ecosystem/Rest/
+
+OpenML metadata model and field definitions
+https://docs.openml.org/contributing/clients/metadata_definition/
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_iris_61.json
+Record ID: 61
+Title: iris
+GET https://www.openml.org/api/v1/json/data/61
+
+02_anneal_1.json
+Record ID: 1
+Title: anneal
+GET https://www.openml.org/api/v1/json/data/1
+
+03_mnist_784_554.json
+Record ID: 554
+Title: mnist_784
+GET https://www.openml.org/api/v1/json/data/554
+
+04_australian_40981.json
+Record ID: 40981
+Title: Australian
+GET https://www.openml.org/api/v1/json/data/40981
+
+05_house_prices_42165.json
+Record ID: 42165
+Title: house_prices
+GET https://www.openml.org/api/v1/json/data/42165

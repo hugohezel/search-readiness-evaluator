@@ -1,0 +1,46 @@
+GBIF — Biodiversity and ecology
+Collected: 2026-11-18
+Metadata provider: GBIF native Registry REST API
+Object level: Dataset registry record, not an individual species occurrence
+Saved representation: Native GET /v1/dataset/{key} JSON; structured dataset metadata and publishing context
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+Official Registry API reference
+https://techdocs.gbif.org/en/openapi/v1/registry
+
+Official response OpenAPI: GET /dataset/{key}, components.schemas.Dataset
+https://techdocs.gbif.org/openapi/registry.json
+
+Official API overview, conventions and supported resources
+https://techdocs.gbif.org/en/openapi/
+
+DISCOVERY REQUEST USED
+GET https://api.gbif.org/v1/dataset/search?type=SAMPLING_EVENT&limit=12
+
+SAVED SINGLE-RECORD REQUESTS
+Every file is an unchanged successful response body.
+
+01_inaturalist.json
+Record ID: 50c9509d-22c7-4a22-a47d-8c48425ef4a7
+Title: iNaturalist Research-grade Observations
+GET https://api.gbif.org/v1/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7
+
+02_ebird.json
+Record ID: 4fa7b334-ce0d-4e88-aaae-2e0c138d049e
+Title: EOD – eBird Observation Dataset
+GET https://api.gbif.org/v1/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e
+
+03_culicoides_surveillance.json
+Record ID: a50323a7-2973-4042-9369-407f0b5efb19
+Title: A spatio-temporal  _Culicoides_ species dataset produced by the French surveillance program from 2009 to 2012
+GET https://api.gbif.org/v1/dataset/a50323a7-2973-4042-9369-407f0b5efb19
+
+04_kelp_forest_monitoring.json
+Record ID: 154d6192-bea0-4bcb-ab58-1c573081591d
+Title: Monitoring and Evaluation of Kelp Forest Ecosystems in the MLPA Marine Protected Area Network
+GET https://api.gbif.org/v1/dataset/154d6192-bea0-4bcb-ab58-1c573081591d
+
+05_gbif_backbone_taxonomy.json
+Record ID: d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
+Title: GBIF Backbone Taxonomy
+GET https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c

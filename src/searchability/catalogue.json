@@ -1,0 +1,1266 @@
+{
+  "version": "searchability-v1",
+  "groups": [
+    {
+      "id": "G1",
+      "title": "Dataset identity and metadata binding"
+    },
+    {
+      "id": "G2",
+      "title": "Identifying title"
+    },
+    {
+      "id": "G3",
+      "title": "Informative description"
+    },
+    {
+      "id": "G4",
+      "title": "Subject terms and vocabularies"
+    },
+    {
+      "id": "G5",
+      "title": "Scientific content and data representation"
+    },
+    {
+      "id": "G6",
+      "title": "Actors, institutional origin and dates"
+    },
+    {
+      "id": "G7",
+      "title": "Entities, variables and coverage"
+    },
+    {
+      "id": "G8",
+      "title": "How the data were produced"
+    },
+    {
+      "id": "G9",
+      "title": "Relationships to other research objects"
+    }
+  ],
+  "operations": {
+    "READ": {
+      "type": "DET",
+      "description": "Read bound native fields without dropping incomplete rows or owner associations."
+    },
+    "NORMALIZE": {
+      "type": "DET",
+      "description": "Transform values with a shared text, identifier or controlled-value profile; retain originals and namespace evidence without assessing validity."
+    },
+    "VALIDATE": {
+      "type": "DET",
+      "description": "Apply a fixed typed validator to prepared candidates and their original context; report each candidate outcome."
+    },
+    "LOOKUP": {
+      "type": "DET",
+      "description": "Look up an authoritative entry or resolve a target with bounded requests."
+    },
+    "COMPARE": {
+      "type": "DET",
+      "description": "Compare exact canonical values, supported codes or evidenced links."
+    },
+    "LLM": {
+      "type": "LLM",
+      "description": "Run the fixed semantic task on the supplied metadata only."
+    },
+    "REDUCE": {
+      "type": "DET",
+      "description": "Apply the fixed quantifier, completeness and empty-set policy."
+    }
+  },
+  "checks": [
+    {
+      "id": "G1.1",
+      "fujiOverlap": "Identifier namespace and syntax: FsF-F1-01D, FsF-F1-02D.",
+      "group": "G1",
+      "title": "Valid dataset identifier",
+      "display": {
+        "question": "Does at least one dataset identifier have a known namespace and match the syntax for that namespace?",
+        "passed": "At least one dataset identifier has a recognised format.",
+        "failed": "None of the supplied dataset identifiers has a valid, recognised format.",
+        "empty": "The record supplies no dataset identifier."
+      },
+      "type": "DET",
+      "bindings": [
+        "dataset_ids"
+      ],
+      "passRule": "This check passes if at least one dataset identifier has a recognised namespace, valid syntax and any required check digit. It fails if the complete list is empty or every identifier is invalid. A bare number needs a known namespace. If no identifier passes and the list is incomplete or a declared namespace has no supported validator, the result is UNSURE.",
+      "searchabilityBenefit": "Exact lookup and record disambiguation.",
+      "fujiCounterparts": [
+        "FsF-F1-01MD"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Extract every dataset ID with its path and namespace evidence: READ(record, B.dataset_ids) → ids; NORMALIZE(ids, identifier).",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Validate every supplied value: VALIDATE(ids, identifier, identifiers) → valid_ids.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G1.2",
+      "fujiOverlap": "Identifier matches the input: related to F1/F3. This is an integrity check.",
+      "group": "G1",
+      "title": "Dataset identifier matches the input",
+      "display": {
+        "question": "Does a record identifier match the requested dataset and version level, directly or through a documented alias?",
+        "passed": "A record identifier matches the dataset or version you requested.",
+        "failed": "None of the record identifiers matches the dataset or version you requested.",
+        "empty": "The record supplies no dataset identifier to compare with your request."
+      },
+      "type": "DET",
+      "bindings": [
+        "dataset_ids"
+      ],
+      "passRule": "This check passes if any record identifier matches the input at the same dataset or version level, either after normalisation or through a documented alias. It fails if a complete comparison rules out every candidate or the record supplies no identifiers. A missing input, unresolved namespace or version level, or incomplete comparison gives UNSURE when no match can be confirmed.",
+      "searchabilityBenefit": "Retrieval of the intended dataset/version.",
+      "fujiCounterparts": [
+        "FsF-F1-02MD"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Read and canonicalize the input and declared dataset IDs: READ(input, B.input_id); reuse G1.1's ids; NORMALIZE(input_id, identifier); VALIDATE(input_id, identifier, identifiers).",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Compare IDs at the requested level: COMPARE(input_id, ids, same_object, identity). Where direct equality is insufficient, use LOOKUP({input_id, dataset_id, level}, identity, entry) and compare the evidenced aliases. Do not require G1.1 to pass before inspecting its candidates.",
+          "operations": [
+            "COMPARE",
+            "LOOKUP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G2.1",
+      "group": "G2",
+      "title": "Non-placeholder title",
+      "display": {
+        "question": "Is there a nonblank title that contains more than a placeholder?",
+        "passed": "The record gives a title that people can search for.",
+        "passedWithValue": "Readers can search for the dataset under the title “{value}”.",
+        "failed": "None of the supplied titles contains usable text beyond a placeholder.",
+        "empty": "The record supplies no title."
+      },
+      "type": "DET",
+      "bindings": [
+        "titles"
+      ],
+      "passRule": "This check passes if at least one nonblank title falls outside the English list of whole-title placeholders, such as “Untitled” or “Dataset”. It fails if the complete title list is empty or contains only blanks, placeholders or malformed entries. If the title fields are incomplete and no usable title is found, the result is UNSURE.",
+      "searchabilityBenefit": "Title search and recognition in results.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Read and normalize all titles: READ(record, B.titles) → titles; NORMALIZE(titles.text, text).",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(titles, text, placeholders) checks each complete normalized title against the English placeholder list.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G2.2",
+      "group": "G2",
+      "title": "Title contains an identifying detail",
+      "display": {
+        "question": "Does a title identify the subject, data form, scale, place, time or origin of the data?",
+        "passed": "The title includes a detail about the subject, data, scale, place, time or origin.",
+        "failed": "No title detail identifies the subject, data, scale, place, time or origin."
+      },
+      "type": "LLM",
+      "bindings": [
+        "titles"
+      ],
+      "passRule": "This check passes if the LLM quotes a title phrase that identifies the subject, data form, scale, place, time or origin of the data. It fails if a complete title list is empty or a complete review finds no such detail. If incomplete title fields, an unavailable LLM or an invalid response or quotation prevents a decision, the result is UNSURE.",
+      "searchabilityBenefit": "Distinguishing datasets while scanning titles.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.titles); NORMALIZE(titles.text, text); VALIDATE(titles, text). No nonblank title means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Read titles alone and extract identifying details: LLM(G2.2, {titles, detail_types}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Validate evidence against the titles: VALIDATE(findings, llm_evidence, G2.2).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Read only the titles. Copy a concrete subject, data form, scale, place, time or origin detail verbatim into detail and classify it with the supported type enum. Preserve the source wording; explain the classification only in reason. Generic references to data or a study are insufficient."
+      }
+    },
+    {
+      "id": "G3.1",
+      "group": "G3",
+      "title": "Description explains what the data contain",
+      "display": {
+        "question": "Does any description identify what the dataset contains?",
+        "passed": "The description identifies what the dataset contains.",
+        "failed": "No description identifies what the dataset contains."
+      },
+      "type": "LLM",
+      "bindings": [
+        "descriptions"
+      ],
+      "passRule": "This check passes if the LLM can quote one or more description passages that identify what the dataset contains. It fails if descriptions are absent from a complete record or a complete review finds only project aims, article summaries or other text that never identifies the data. Incomplete fields, an unavailable LLM or an unverifiable response give UNSURE when no passage establishes the content.",
+      "searchabilityBenefit": "Concepts and phrases for natural-language queries.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.descriptions) → descriptions; NORMALIZE(descriptions.text, text); VALIDATE(descriptions, text). No nonblank description means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Extract supported data-content statements jointly: LLM(G3.1, {descriptions}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G3.1).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Read descriptions together. Copy a contiguous description passage stating what the evaluated data contain verbatim into content and quote it as evidence. Explain its meaning only in reason. Project aims or an article summary alone do not establish data content."
+      }
+    },
+    {
+      "id": "G3.2",
+      "group": "G3",
+      "title": "Description adds a fact beyond the title",
+      "display": {
+        "question": "Does a description give a fact about the data beyond what any title says?",
+        "passed": "The description gives a detail about the data beyond what the title says.",
+        "failed": "The descriptions add no identifiable fact about the data beyond the title."
+      },
+      "type": "LLM",
+      "bindings": [
+        "titles",
+        "descriptions"
+      ],
+      "passRule": "This check passes if the LLM can quote a fact about the data from a description and show that none of the titles conveys it. With a title available, it fails if descriptions are absent or a complete comparison finds no new fact. Paraphrasing or translating a title adds no fact. The result is UNSURE if there is no comparison title, or if incomplete metadata, an unavailable LLM or an invalid response prevents a decision.",
+      "searchabilityBenefit": "Matches more specific queries than the title supports.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.titles); READ(record, B.descriptions); NORMALIZE(titles.text, text); NORMALIZE(descriptions.text, text); VALIDATE(titles_and_descriptions, text). If no nonblank comparison title is available, return UNSURE. Otherwise, absent descriptions fail. Use COMPARE(descriptions, titles, equal, text) to mark whole-value title copies; if every description is a copy, return FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Compare remaining descriptions with all title meanings: LLM(G3.2, {titles, descriptions_without_exact_copies}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G3.2).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Find one description fact about content, variables, extent, conditions or observation units that no title already expresses. Copy the fact verbatim into fact and an exact source fragment carrying its additional content into adds. Explain the comparison only in reason. A paraphrase or translation adds no fact."
+      }
+    },
+    {
+      "id": "G4.1",
+      "fujiOverlap": "Keyword presence: FsF-F2-01M. Borderline overlap, limited to presence.",
+      "group": "G4",
+      "title": "Searchable subject term present",
+      "display": {
+        "question": "Is there at least one searchable keyword, subject label or indexable subject code?",
+        "passed": "The record includes a searchable keyword, subject label or subject code.",
+        "passedWithValue": "The record includes the searchable subject term “{value}”.",
+        "failed": "None of the supplied subject terms contains usable text.",
+        "empty": "The record lists no keywords or subject terms."
+      },
+      "type": "DET",
+      "bindings": [
+        "terms"
+      ],
+      "passRule": "This check passes if at least one mapped field contains a nonblank keyword, subject label or searchable subject code. It fails if a complete record supplies none. If the subject fields are unmapped or incomplete and no usable term is found, the result is UNSURE.",
+      "searchabilityBenefit": "Keyword matches and subject facets.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Extract and normalize term values: READ(record, B.terms) → terms; NORMALIZE(terms, text); VALIDATE(terms, text) → nonblank_terms. Use only documented conversion for numeric codes.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Report the normalizer's groups of equal canonical terms as duplicate warnings. Retain their original paths; duplicates do not affect the verdict.",
+          "operations": []
+        }
+      ]
+    },
+    {
+      "id": "G4.2",
+      "group": "G4",
+      "title": "Subject terms show no evidence of a topical mismatch",
+      "display": {
+        "question": "Can every subject term be assessed against the title or description without a clear topical mismatch?",
+        "passed": "Every supplied term could be assessed against the title or description, and none showed a clear mismatch.",
+        "failed": "At least one subject term conflicts with the topic described in the record.",
+        "empty": "The record lists no subject terms to compare with its topic."
+      },
+      "type": "LLM",
+      "bindings": [
+        "terms",
+        "titles",
+        "descriptions"
+      ],
+      "passRule": "This check passes if the LLM can assess every nonblank subject term against a title or description and finds no clear topical mismatch. A term may be relevant without appearing verbatim. One evidenced mismatch fails the check, as does a complete record with no terms. If no mismatch is confirmed, missing context, incomplete coverage, an unavailable LLM or an invalid assessment gives UNSURE.",
+      "searchabilityBenefit": "Fewer irrelevant hits from misleading subject terms.",
+      "fujiCounterparts": [
+        "FsF-F2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Reuse G4.1's nonblank terms; READ(record, B.titles); READ(record, B.descriptions); NORMALIZE(titles_and_descriptions, text). No terms means FAIL; no assessable context means UNSURE.",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Assess every term, without requiring a positive connection for every one: LLM(G4.2, {terms, titles, descriptions}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G4.2), including complete coverage of term keys.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Review every term in context and copy each original input term unchanged into term. Use the supported assessment enum and explain the judgement only in reason. Allow indirect topics, methods and instruments. Fail only for a clear mismatch; being unmentioned is insufficient. Pass if context permits assessment and no mismatch is evidenced; otherwise return UNSURE."
+      }
+    },
+    {
+      "id": "G4.3",
+      "group": "G4",
+      "title": "Controlled subject matches its vocabulary concept",
+      "display": {
+        "question": "Does every controlled subject identify an existing vocabulary concept and use a matching label?",
+        "passed": "Every controlled subject has a recognised identifier and a matching vocabulary label.",
+        "failed": "At least one controlled subject lacks a valid concept identifier or a matching label.",
+        "empty": "The record declares no controlled subjects to verify."
+      },
+      "type": "DET",
+      "bindings": [
+        "controlled_subjects"
+      ],
+      "passRule": "This check passes if every declared controlled subject has a valid identifier for an existing concept and matches a preferred or alternative label in the applicable language. One missing or invalid identifier, missing label, absent concept or confirmed label mismatch fails the check. If no failure is confirmed, an incomplete list or inconclusive vocabulary or language lookup gives UNSURE. A complete record with no controlled subjects is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Concept grouping, synonyms and query expansion.",
+      "fujiCounterparts": [
+        "FsF-I2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.controlled_subjects); NORMALIZE(subject_ids, identifier); VALIDATE(subject_ids, identifier, vocabulary_namespace); LOOKUP({scheme, id}, vocabularies, entry).",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE",
+            "LOOKUP"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Validate supplied labels as text; normalize them and the concept's applicable preferred/alternative labels. Use COMPARE(label, applicable_labels, member, vocabulary_label_rules).",
+          "operations": [
+            "COMPARE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G5.1",
+      "group": "G5",
+      "title": "Scientific kind of data is identifiable",
+      "display": {
+        "question": "Does the record identify a specific scientific kind of data?",
+        "passed": "The record identifies a specific kind of scientific data.",
+        "failed": "The record gives no specific kind of scientific data."
+      },
+      "type": "LLM",
+      "bindings": [
+        "titles",
+        "descriptions",
+        "data_types"
+      ],
+      "passRule": "This check passes if the LLM quotes a title, description or data-type field that identifies a specific scientific kind of data, such as simulation trajectories. It fails if a complete review finds no identifiable kind, including when the record says only “dataset”. If incomplete fields, an unavailable LLM or an invalid response prevents a decision, the result is UNSURE.",
+      "searchabilityBenefit": "Searches for particular kinds of scientific evidence.",
+      "fujiCounterparts": [
+        "FsF-R1-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.content_context); NORMALIZE(content_context, text); VALIDATE(content_context, text). Include exact field definitions for supplied codes. No populated permitted context means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Identify a concrete scientific data kind: LLM(G5.1, {content_context, code_definitions}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G5.1).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Identify what the scientific records consist of. Copy the qualifying source phrase verbatim into kind and quote it as evidence; explain what it identifies only in reason. ‘Dataset’ alone is insufficient. Do not require a separate representation claim."
+      }
+    },
+    {
+      "id": "G5.2",
+      "group": "G5",
+      "title": "Data representation is identifiable",
+      "display": {
+        "question": "Does the record describe how the data are structured for analysis?",
+        "passed": "The record describes a structure that readers can use for analysis.",
+        "failed": "The record gives no identifiable analytical structure, such as a table, image or time series."
+      },
+      "type": "LLM",
+      "bindings": [
+        "titles",
+        "descriptions",
+        "representations"
+      ],
+      "passRule": "This check passes if the LLM quotes a title, description or representation field that identifies how the data are structured for analysis, such as a table, image or time series. It fails if a complete assessment finds no such structure. A filename extension or archive type alone is insufficient. If incomplete fields, an unavailable LLM or an unverifiable response prevents a decision, the result is UNSURE.",
+      "searchabilityBenefit": "Selection for a particular analysis or data structure.",
+      "fujiCounterparts": [
+        "FsF-R1-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.representation_context); NORMALIZE(representation_context, text); VALIDATE(representation_context, text). No populated permitted context means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Extract an explicit representation or unambiguous structural description: LLM(G5.2, {representation_context, code_definitions}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G5.2).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Quote how the scientific data are organized, using an explicit representation or unambiguous structural description. Copy that source phrase verbatim into representation; explain its interpretation only in reason. A generic dataset label, archive or filename extension alone is insufficient."
+      }
+    },
+    {
+      "id": "G5.3",
+      "fujiOverlap": "File format or MIME type present: FsF-F3-01M-1, FsF-R1-01MD-2a.",
+      "group": "G5",
+      "title": "File format is identifiable for every data file",
+      "display": {
+        "question": "Is the file list complete, with an identifiable format for every data file and at least one data file?",
+        "passed": "Every data file in the inventory has an identifiable format.",
+        "failed": "At least one data file has no identifiable format.",
+        "empty": "The file inventory lists no data files to check."
+      },
+      "type": "DET",
+      "bindings": [
+        "files"
+      ],
+      "passRule": "This check passes if the inventory is complete, contains at least one data file and identifies every data file’s format through a declaration, media type or recognised filename extension. One malformed file entry or data file with no format evidence fails the check, as does a complete inventory with no data files. An unfamiliar format declaration that cannot be verified, or an incomplete inventory, gives UNSURE if no file has failed.",
+      "searchabilityBenefit": "File-format filters for compatible tools.",
+      "fujiCounterparts": [
+        "FsF-R1-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.files) → files. If needed, use LOOKUP(page_key, B.inventory_endpoint, entry) for remaining metadata pages. Retain all data candidates and the completeness flag; fetch no file contents.",
+          "operations": [
+            "READ",
+            "LOOKUP"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "For every candidate, use VALIDATE(files, format, {format, mime, name, formats}). Record which explicit value or suffix established the format; flag conflicts and files lacking evidence.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6.1",
+      "fujiOverlap": "Named creator present: FsF-F2-01M (creator).",
+      "group": "G6",
+      "title": "Named actor present",
+      "display": {
+        "question": "Does the record name a creator, contributor or publisher?",
+        "passed": "The record names at least one creator, contributor or publisher.",
+        "passedWithValue": "The record lists {value} among its creators, contributors or publishers.",
+        "failed": "None of the listed creators, contributors or publishers has a usable name.",
+        "empty": "The record lists no creators, contributors or publishers."
+      },
+      "type": "DET",
+      "bindings": [
+        "actors"
+      ],
+      "passRule": "This check passes if the record names at least one creator, contributor or publisher, including through separate given and family names. It fails if the complete list is empty or contains only entries without a usable name, even when they have identifiers. If the list is incomplete and no name is found, the result is UNSURE.",
+      "searchabilityBenefit": "Discovery by researcher, team or publisher.",
+      "fujiCounterparts": [
+        "FsF-F2-01M",
+        "FsF-R1.2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Inspect all mapped entries: READ(record, B.actors) → actors; assemble display names only as documented; NORMALIZE(actors.name, text).",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(actors.name, text) → named_actors. Do not stop at the first blank entry.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6.2",
+      "group": "G6",
+      "title": "Role is interpretable for every actor",
+      "display": {
+        "question": "Does each listed person or organisation have a role as specific as the repository requires?",
+        "passed": "Every listed person or organisation has a documented role.",
+        "passedWithValue": "The listed role is “{value}”.",
+        "failed": "At least one listed person or organisation lacks a sufficiently specific role.",
+        "empty": "The record lists no people or organisations whose roles need checking."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "actors",
+        "descriptions"
+      ],
+      "passRule": "This check passes if every listed person or organisation has a role at the specificity the repository requires. Evidence can come from a role field, its documented meaning or an LLM quotation linking the actor to a role. One malformed entry or a confirmed missing or insufficient role fails the check. If no failure is confirmed, an ambiguous role, an incomplete list or an unavailable or invalid LLM assessment gives UNSURE. A complete record with no listed actors is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Searches and facets by actor role.",
+      "fujiCounterparts": [
+        "FsF-R1.2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.actors); NORMALIZE(actor_roles, controlled); COMPARE(roles, required_supported_roles, member, roles). Prefer an evidenced specific role; otherwise use a sufficient container role. Preserve conflicts and unsatisfied subtype requirements.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Only for actors whose role requires explicit prose interpretation, use LLM(G6.2, {unresolved_actors, linked_role_text, roles}). Do not infer a role from a name, affiliation or general expertise.",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G6.2); COMPARE(extracted_roles, required_supported_roles, member, roles); keep one result for every original actor.",
+          "operations": [
+            "VALIDATE",
+            "COMPARE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Map an explicit statement about the specified actor to an exact supported role enum value. Quote the actor–role statement verbatim and explain the mapping only in reason. Do not infer a role from affiliation, expertise or name."
+      }
+    },
+    {
+      "id": "G6.3",
+      "group": "G6",
+      "title": "Supplied actor identifiers identify the linked actors",
+      "display": {
+        "question": "Is every supplied actor identifier valid, registered and linked to a person or organisation with a matching name?",
+        "passed": "Every supplied identifier is valid and matches its named person or organisation in the registry.",
+        "failed": "At least one identifier is invalid or could not be linked to its named person or organisation.",
+        "empty": "The record supplies no identifiers for people or organisations."
+      },
+      "type": "DET",
+      "bindings": [
+        "actors"
+      ],
+      "passRule": "This check passes if every supplied actor identifier is valid, belongs to a named person or organisation and has a registry entry with a matching name or alias. One malformed identifier, unnamed owner or registry-confirmed absence fails the check. If no failure is confirmed, an incomplete list, unavailable registry or inconclusive name match gives UNSURE. A complete record with no actor identifiers is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Namesake disambiguation and grouping across name variants.",
+      "fujiCounterparts": [],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.actor_ids); NORMALIZE(actor_ids, identifier); VALIDATE(actor_ids, identifier, identifiers). Retain invalid and blank supplied IDs.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "For syntactically valid IDs, LOOKUP({namespace, value}, actors, entry). Use COMPARE(id, owning_actor, linked, B.actor_ids) to verify the record-level attachment and COMPARE(owning_actor, registry_actor, actor_compatible, actors) for compatibility.",
+          "operations": [
+            "LOOKUP",
+            "COMPARE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6.4",
+      "group": "G6",
+      "title": "Institution linked to dataset origin",
+      "display": {
+        "question": "Does the record link a named institution to producing or publishing the dataset?",
+        "passed": "The record links a named institution to the production or publication of the dataset.",
+        "failed": "No named institution could be linked to the production or publication of the dataset.",
+        "empty": "The record supplies no institutional name or affiliation linked to producing or publishing the data."
+      },
+      "type": "DET",
+      "bindings": [
+        "actors",
+        "institutions"
+      ],
+      "passRule": "This check passes if a named institution is credited as creator, producer or publisher, or appears as the affiliation of someone with a qualifying production role. It fails if a complete record contains no qualifying link, for example if it names only a help desk. Without a confirmed link, an unclear role or incomplete institutional or actor fields give UNSURE.",
+      "searchabilityBenefit": "Retrieval by the institution producing or publishing the data.",
+      "fujiCounterparts": [
+        "FsF-F2-01M",
+        "FsF-R1.2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.institution_edges); NORMALIZE(institution_name, text); VALIDATE(institution_name, text).",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "COMPARE(edge, {dataset, credited_actor, institution}, linked, B.institution_edges) and COMPARE(relationship, {creator, producer, publisher, affiliation_of_creator_or_producer}, member, origin_rules). These are structural/schema-grounded links, not inferred organizational mentions.",
+          "operations": [
+            "COMPARE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6.5",
+      "fujiOverlap": "Publication or update date present: FsF-F2-01M (publication date).",
+      "group": "G6",
+      "title": "Publication or update date present",
+      "display": {
+        "question": "Is there a valid publication or update date?",
+        "passed": "The record supplies a valid publication or update date.",
+        "passedWithValue": "The record gives {value} as a publication or update date.",
+        "failed": "None of the relevant dates is a valid publication or update date.",
+        "empty": "The record supplies no identifiable publication or update date."
+      },
+      "type": "DET",
+      "bindings": [
+        "dates"
+      ],
+      "passRule": "This check passes if at least one publication or update date is calendar-valid in the format declared by the repository. It fails if a complete record has no such date, including when it gives only collection dates. If no date passes and the relevant fields are incomplete or the date format is unsupported, the result is UNSURE.",
+      "searchabilityBenefit": "Publication/update filters.",
+      "fujiCounterparts": [
+        "FsF-F2-01M",
+        "FsF-R1.2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.record_dates); COMPARE(event_role, {publication, update}, member, event_definitions).",
+          "operations": [
+            "READ",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(record_dates.value, date, date_parser); retain event role, precision and timezone with each parsed value.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G7.1",
+      "group": "G7",
+      "title": "Studied entity is identifiable",
+      "display": {
+        "question": "Can readers tell what object or population was studied?",
+        "passed": "The record identifies a specific object or population that was studied.",
+        "failed": "The record identifies no specific object or population that was studied."
+      },
+      "type": "LLM",
+      "bindings": [
+        "titles",
+        "descriptions",
+        "entities"
+      ],
+      "passRule": "This check passes if the LLM quotes a title, description or entity field naming an object, class or population actually studied. It fails if a complete review finds none, including when the record gives only a broad research topic. If incomplete fields, an unavailable LLM or an invalid response or quotation prevents a decision, the result is UNSURE.",
+      "searchabilityBenefit": "Discovery by studied object or population.",
+      "fujiCounterparts": [],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.entity_context); NORMALIZE(entity_context, text); VALIDATE(entity_context, text); include exact definitions for supplied entity codes. No populated permitted context means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Identify what or whom the data actually concern: LLM(G7.1, {entity_context, code_definitions}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G7.1).",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Identify an entity or class actually studied: what or whom are these data about? Copy its source naming phrase verbatim into entity and quote it as evidence, preserving its grammatical form. Explain the identification only in reason. A broad research topic, author, repository or filename alone is insufficient."
+      }
+    },
+    {
+      "id": "G7.2",
+      "group": "G7",
+      "title": "Named variable linked to the studied entity",
+      "display": {
+        "question": "Does at least one variable have a meaningful name and a link to the object or population it describes?",
+        "passed": "At least one variable has a meaningful name and a link to what it describes.",
+        "failed": "None of the supplied variables has both a meaningful name and a link to what it describes.",
+        "empty": "The record supplies no variable descriptions to check."
+      },
+      "type": "DET",
+      "bindings": [
+        "variables",
+        "entities"
+      ],
+      "passRule": "This check passes if at least one structured variable has an interpretable name, label or documented definition and a link to the object or population it describes. It fails if the complete fields contain no qualifying variable, for example when the only variable is an unexplained “v1” or has no entity link. Incomplete variable fields or an entity reference that cannot be checked against incomplete metadata give UNSURE when no variable passes.",
+      "searchabilityBenefit": "Queries for a specific property of a studied entity.",
+      "fujiCounterparts": [
+        "FsF-R1-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.variables) → variables. For supplied codes needing definitions, use LOOKUP(code, variable_dictionary, entry); retain unresolved descriptors.",
+          "operations": [
+            "READ",
+            "LOOKUP"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(variable_label, label, {label_binding, definitions, placeholders}) checks the label against the English placeholder list. COMPARE(variable, studied_entity, linked, B.variable_entity_links). A schema field definition alone does not create a populated variable descriptor in an otherwise empty record.",
+          "operations": [
+            "VALIDATE",
+            "COMPARE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G7.3",
+      "group": "G7",
+      "title": "Geographic coverage is identifiable",
+      "display": {
+        "question": "Does a valid place or geometry identify where the data were collected or which area they represent?",
+        "passed": "A named place or valid set of geographic coordinates identifies the area covered by the data.",
+        "failed": "The record gives no usable place or coordinates linked to the area covered by the data."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "spatial",
+        "descriptions"
+      ],
+      "passRule": "This check passes if a named place, valid coordinates or a valid geometry identify where the data were collected or the area they represent. Place labels are checked against the English placeholder list. The checker tries structured coverage first, then asks the LLM to find coverage in descriptions if needed. It fails if a complete assessment finds no valid dataset location. With no confirmed location, an unsupported coordinate system or geometry, incomplete fields or an unavailable or invalid LLM assessment gives UNSURE.",
+      "searchabilityBenefit": "Place queries, geographic filters and map search.",
+      "fujiCounterparts": [],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.spatial_coverage); VALIDATE(candidates, spatial, spatial_parser); COMPARE(candidate, data_coverage_scope, linked, B.spatial_coverage). If any structured candidate passes, the check passes; retain all other candidates as diagnostics.",
+          "operations": [
+            "READ",
+            "VALIDATE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Otherwise, READ(record, B.coverage_text); NORMALIZE(coverage_text, text); VALIDATE(coverage_text, text). Known absence of both structured evidence and nonblank text means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Extract from the fixed text inputs: LLM(G7.3, {coverage_text}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G7.3); VALIDATE(extracted_places_or_geometries, spatial, spatial_parser). Keep the earlier structured results rather than replacing them.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Extract a place or geometry explicitly linked to where the data were collected or the area represented. Copy place names and declared CRS text verbatim; encode only explicitly supplied geometry in the required GeoJSON form without changing coordinates. Quote the original coverage link and explain the interpretation only in reason. Exclude actor addresses and affiliations."
+      }
+    },
+    {
+      "id": "G7.4",
+      "group": "G7",
+      "title": "Temporal coverage is identifiable",
+      "display": {
+        "question": "Does a valid date or interval identify when observations or the represented events took place?",
+        "passed": "A date or time interval identifies when the observations or events took place.",
+        "failed": "The record gives no valid date or time interval linked to the observations or events."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "temporal",
+        "descriptions"
+      ],
+      "passRule": "This check passes if a valid date or interval identifies when observations or the represented events took place. The checker tries structured coverage first, then asks the LLM to find dates in descriptions if needed. It fails if a complete assessment finds no valid observation time, even when a publication date is present. Without a confirmed date or interval, an unsupported date format, incomparable bounds, incomplete metadata or an unavailable or invalid LLM assessment gives UNSURE.",
+      "searchabilityBenefit": "Discovery by the period represented in the data.",
+      "fujiCounterparts": [],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.temporal_coverage); VALIDATE(candidates, temporal, temporal_parser); COMPARE(candidate, represented_data_time, linked, B.temporal_coverage). If any structured candidate passes, the check passes; retain all other candidates as diagnostics.",
+          "operations": [
+            "READ",
+            "VALIDATE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "Otherwise, READ(record, B.coverage_text); NORMALIZE(coverage_text, text); VALIDATE(coverage_text, text). Known absence of both structured evidence and nonblank text means FAIL.",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "Extract from the fixed text inputs: LLM(G7.4, {coverage_text}).",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G7.4); VALIDATE(extracted_time, temporal, temporal_parser). Keep earlier structured results. Values contain either kind=point with point, or kind=interval with start/end; retain precision and any explicitly open bound.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Extract when the observations or represented phenomenon occurred. Quote the original context verbatim. Convert only the date representation to the required ISO form, preserving the evidenced era, bounds and precision; use the prescribed kind, precision and open-bound values. Explain conversions only in reason. Publication/update dates alone do not count; do not invent interval bounds."
+      }
+    },
+    {
+      "id": "G8.1",
+      "group": "G8",
+      "title": "Data production methods have a role and scope",
+      "display": {
+        "question": "Is at least one production method or instrument identified, with a role and scope for each?",
+        "passed": "Each identified method, process or instrument has a stated role and a link to the data it affected.",
+        "failed": "At least one production method or instrument lacks a clear role or a link to the data it affected.",
+        "empty": "The record identifies no method, process or instrument used to produce the data."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "production_items",
+        "production_text",
+        "descriptions"
+      ],
+      "passRule": "This check passes if at least one production method, process or instrument is identified and every identified item has a supported role and an explicit link to the data it affected. The checker examines structured entries and uses the LLM to review descriptions and production text. One item with a confirmed missing name, role or scope fails the check, as does a complete review that finds no items. If no failure is confirmed, ambiguous links, incomplete coverage or an unavailable or invalid LLM assessment give UNSURE.",
+      "searchabilityBenefit": "Queries combining data with production methods or instruments.",
+      "fujiCounterparts": [
+        "FsF-R1.2-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.production_items) → production_candidates; VALIDATE(name, text); NORMALIZE(role, controlled); COMPARE(role, production_roles, member, roles); COMPARE(item, scope, linked, B.production_scope_links). Retain candidates missing role or scope.",
+          "operations": [
+            "READ",
+            "VALIDATE",
+            "NORMALIZE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "READ(record, B.production_text); NORMALIZE(production_text, text); VALIDATE(production_text, text).",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "For mapped production text, use LLM(G8.1, {production_text, unresolved_structured_items, production_roles}). Extract all additional production items and resolve existing items only through explicit evidence. Preserve original keys; do not discard an unresolved structured item. Exclude techniques mentioned solely as context or later reuse.",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G8.1); COMPARE(extracted_roles, production_roles, member, roles). Combine structured and grounded text items, preserving each item's role/scope evidence and scan completeness.",
+          "operations": [
+            "VALIDATE",
+            "COMPARE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Identify every method, process/action or instrument credited with producing these data. Copy item and its affected-data scope as separate contiguous, verbatim fragments of the quoted production statement, preserving the original wording and grammatical form. Preserve a required input item's supplied name. Use an exact supported role enum; scope may use the fixed marker dataset only for an explicitly evidenced whole-dataset scope. Explain interpretations only in reason. Exclude context and later reuse; retain items whose role or scope is missing with null missing fields."
+      }
+    },
+    {
+      "id": "G9.1",
+      "fujiOverlap": "Related identifier present: FsF-I3-01M. Overlap is limited to presence.",
+      "group": "G9",
+      "title": "Explicit link to a related research object",
+      "display": {
+        "question": "Does at least one relationship name a specific target identifier or URI and explain its connection to the dataset?",
+        "passed": "The record identifies a related object and explains how it is connected to this dataset.",
+        "failed": "No related object has both an identifier and an explicit connection to this dataset."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "relations",
+        "descriptions",
+        "dataset_ids"
+      ],
+      "passRule": "This check passes if a structured relationship or an LLM quotation from a description connects the dataset to another object with a specific target identifier or URI. It fails if a complete review finds no such pair, including when it finds only bare identifiers or references to the dataset itself. If no relationship is confirmed, incomplete fields or an unavailable or invalid LLM extraction give UNSURE.",
+      "searchabilityBenefit": "Discovery through related publications, studies or datasets.",
+      "fujiCounterparts": [
+        "FsF-I3-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(record, B.relations) → relation_candidates. Keep predicate–target associations. Use VALIDATE(target, text) and COMPARE(assertion, {dataset, target}, linked, B.relation_links) to test complete explicit pairs; documented identifier conversion is allowed. Syntax validation belongs to G9.2.",
+          "operations": [
+            "READ",
+            "VALIDATE",
+            "COMPARE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "READ(record, B.relation_text); NORMALIZE(relation_text, text); VALIDATE(relation_text, text).",
+          "operations": [
+            "READ",
+            "NORMALIZE",
+            "VALIDATE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "When mapped relation text is nonblank, use LLM(G9.1, {relation_text, assessed_dataset_ids}). Extract explicit relations with literal target IDs/URIs. Retain incomplete assertions with target=null and bare candidate target IDs with relationship_text=null; never invent a target from a publication title. Exclude confirmed IDs of the assessed dataset itself.",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G9.1); persist the union of all structured/text candidates, including incomplete pairs and bare targets. A quoted bare ID is retained but cannot pass this check. Complete extraction before downstream universal checks, even if one pair already establishes G9.1's pass.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Extract explicit dataset–object relationships. Copy target IDs/URIs, relationship_text and explicit subject phrases verbatim from the supplied assertions, preserving identifier spelling and prefixes. The fixed subject marker dataset is allowed only for the explicitly identified evaluated dataset. Quote the target and relationship together when present and explain the interpretation only in reason. Retain incomplete assertions and bare IDs with null missing slots; never invent identifiers."
+      }
+    },
+    {
+      "id": "G9.2",
+      "group": "G9",
+      "title": "Related-object identifiers have valid syntax",
+      "display": {
+        "question": "Does each supplied target identifier have valid syntax and agree with its declared scheme?",
+        "passed": "Every supplied target identifier has a valid format consistent with its stated identifier scheme.",
+        "failed": "At least one related identifier is malformed or conflicts with its stated identifier scheme.",
+        "empty": "The record supplies no related-object identifiers to validate."
+      },
+      "type": "DET",
+      "bindings": [
+        "relations",
+        "descriptions"
+      ],
+      "passRule": "This check passes if every target identifier supplied in the relationships from G9.1 has valid syntax and agrees with any declared scheme. One malformed identifier or conflicting scheme fails the check. If no failure is confirmed, an unsupported declared scheme or an incomplete target list gives UNSURE. A complete list with no supplied target identifiers is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Correct lookup keys and resolver selection.",
+      "fujiCounterparts": [
+        "FsF-I3-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(relation_candidates, supplied_targets). Include every supplied target, even when its relationship is missing. NORMALIZE(targets, identifier) selects the most specific recognized namespace before generic URL handling.",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(targets, identifier, {identifiers, declared_scheme}). Do not reinterpret an invalid recognized PID as an ordinary URL to obtain a pass.",
+          "operations": [
+            "VALIDATE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G9.3",
+      "group": "G9",
+      "title": "Relationship type and direction are interpretable",
+      "display": {
+        "question": "Does each declared relationship have a specific type and a clear direction, or a symmetric type?",
+        "passed": "Every declared relationship has a specific type and a clear direction or is symmetric.",
+        "failed": "At least one declared relationship lacks a specific type or gives an incorrect direction.",
+        "empty": "The record declares no relationships to interpret."
+      },
+      "type": "BOTH",
+      "bindings": [
+        "relations",
+        "descriptions"
+      ],
+      "passRule": "This check passes if every declared relationship has a specific supported type and either a clear direction from the dataset’s perspective or a symmetric type. The LLM interprets relationships stated in prose. One malformed declaration, missing or generic type, or confirmed incorrect direction fails the check. If no failure is confirmed, an undefined type, ambiguous direction, incomplete list or unavailable or invalid LLM assessment gives UNSURE. A complete record with no declared relationships is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Distinguishing sources, derived products, parts and versions while traversing links.",
+      "fujiCounterparts": [
+        "FsF-I3-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "READ(relation_candidates, declared_relationships). Every structured relation entry is included, even if its predicate is missing; a bare prose ID without an assertion is not a declared relationship. NORMALIZE(predicates, controlled) maps documented types and inverts only documented opposite-direction conventions.",
+          "operations": [
+            "READ",
+            "NORMALIZE"
+          ]
+        },
+        {
+          "method": "LLM",
+          "description": "For explicit prose assertions requiring interpretation, use LLM(G9.3, {assertions, original_evidence, supported_relations}). Keep their original candidate keys and targets.",
+          "operations": [
+            "LLM"
+          ]
+        },
+        {
+          "method": "DET",
+          "description": "VALIDATE(findings, llm_evidence, G9.3); COMPARE(canonical_type, supported_specific_relations, member, relations); COMPARE(assertion, dataset_oriented_edge, linked, direction_evidence). Accept an evidenced symmetric predicate without inventing an orientation.",
+          "operations": [
+            "VALIDATE",
+            "COMPARE"
+          ]
+        }
+      ],
+      "task": {
+        "instruction": "Map each supplied assertion to an exact supported specific relation enum from the dataset's perspective, using the prescribed direction enum. Copy the supplied target identifier unchanged and quote the original assertion verbatim; explain the mapping only in reason. Identify subject and target; invert only with evidence. Preserve symmetric relations. Generic ‘related to’ is insufficient."
+      }
+    },
+    {
+      "id": "G9.4",
+      "group": "G9",
+      "title": "Resolvable related targets are reachable",
+      "display": {
+        "question": "Does every related identifier with a known resolver reach a destination specific to its target?",
+        "passed": "Every related identifier with a supported resolver leads to a page or resource for that object.",
+        "failed": "At least one related identifier is invalid or its destination could not be found.",
+        "empty": "The record has no related identifiers with a known resolution method to check."
+      },
+      "type": "DET",
+      "bindings": [
+        "relations",
+        "descriptions"
+      ],
+      "passRule": "This check passes if at least one target has a supported resolver and every eligible identifier is valid and reaches a page or resource specific to that target. One invalid eligible identifier or confirmed missing target fails the check. If no failure is confirmed, an unknown resolver, temporary service error, generic landing page or incomplete list gives UNSURE. A complete list with no eligible targets is NOT_APPLICABLE.",
+      "searchabilityBenefit": "Usable navigation to related research objects.",
+      "fujiCounterparts": [
+        "FsF-I3-01M"
+      ],
+      "duplicateOf": [],
+      "steps": [
+        {
+          "method": "DET",
+          "description": "Reuse every supplied target and its G9.2 namespace/syntax result, regardless of G9.1's outcome. Include namespaces with a defined resolution mechanism. Known namespaces without one are out of scope; unresolved namespace/resolver support contributes UNSURE. A malformed target in a resolvable namespace fails without making a request.",
+          "operations": []
+        },
+        {
+          "method": "DET",
+          "description": "For valid eligible targets, use LOOKUP({namespace, canonical_target}, retrieval_profile, target). Reuse a result for exact duplicate keys, while retaining evidence for every original target. Record final endpoint, response and time.",
+          "operations": [
+            "LOOKUP"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metadata Evaluation Results</title>
+  <link rel="stylesheet" href="/viewer.css">
+  <script type="module" src="/viewer.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#overview"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Metadata Searchability</a>
+      <nav aria-label="Main navigation"><a href="#search-readiness-evaluator">Search Readiness Evaluator</a><a href="#fuji">F-UJI</a><a href="#comparison">Comparison</a></nav>
+    </div>
+  </header>
+  <main id="overview">
+    <div class="page-heading" id="prehlad">
+      <h1>Evaluation results</h1>
+      <button type="button" id="refresh">Refresh</button>
+    </div>
+    <section class="tool-section" id="search-readiness-evaluator" aria-labelledby="metadata-checker">
+      <!-- Keep the original fragment valid for existing bookmarks. -->
+      <h2 id="metadata-checker">Search Readiness Evaluator</h2>
+      <p class="load-state" role="status">Loading results…</p>
+      <details class="warnings" hidden><summary></summary><ul></ul></details>
+      <div class="reports"></div>
+    </section>
+    <section class="tool-section" id="fuji" aria-labelledby="fuji-heading">
+      <h2 id="fuji-heading">F-UJI</h2>
+      <p class="load-state" role="status">Loading results…</p>
+      <details class="warnings" hidden><summary></summary><ul></ul></details>
+      <div class="reports"></div>
+    </section>
+    <section class="tool-section" id="comparison" aria-labelledby="porovnanie">
+      <h2 id="porovnanie">Comparison with F-UJI</h2>
+      <p id="comparison-state" class="load-state" role="status">Loading results from both tools…</p>
+      <div id="comparison-results"></div>
+    </section>
+  </main>
+  <template id="export-menu">
+    <details class="export">
+      <summary>Export CSV <span aria-hidden="true">▾</span></summary>
+      <div class="export-options">
+        <button type="button" class="export-all">All verdicts</button>
+        <button type="button" class="export-audit">Blind review sample</button>
+      </div>
+    </details>
+  </template>
+  <dialog id="inspector" aria-labelledby="case-title">
+    <div class="dialog-heading">
+      <div><span class="check-code" id="case-code"></span><h2 id="case-title"></h2></div>
+      <button type="button" id="close">Close <span aria-hidden="true">×</span></button>
+    </div>
+    <p class="question" id="case-question" lang="en"></p>
+    <div class="inspector-body">
+      <aside class="case-picker">
+        <h3>Records <span id="case-count"></span></h3>
+        <p id="case-scope"></p>
+        <input id="search" type="search" placeholder="Search by identifier" aria-label="Search by identifier">
+        <div class="case-list" id="case-list"></div>
+      </aside>
+      <section id="record-detail" class="record-detail" aria-label="Record details" aria-live="polite"></section>
+    </div>
+  </dialog>
+</body>
+</html>

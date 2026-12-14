@@ -1,0 +1,50 @@
+MAST — Observational astronomy
+Collected: 2026-11-18
+Metadata provider: MAST Mashup API, Mast.Caom.Filtered
+Object level: One CAOM observation/product group, identified by obsid
+Saved representation: Native JSON result envelope with exactly one data row, fields and paging
+Scope: Observation fields are under data[0]. Sky coordinates describe the observed target. Product inventories require a separate request.
+
+DOCUMENTATION AND RESPONSE SCHEMAS
+MAST API requests, services and completion states
+https://mast.stsci.edu/api/v0/
+
+Response schema: native JSON envelope, fields, paging and status
+https://mast.stsci.edu/api/v0/md_result_formats.html
+
+CAOM response column definitions, types and units
+https://mast.stsci.edu/api/v0/_c_a_o_mfields.html
+
+Official tutorial including observation and product requests
+https://mast.stsci.edu/api/v0/MastApiTutorial.html
+
+DISCOVERY / FIELD-DISCOVERY REQUEST USED
+https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obs_collection%22%2C%22values%22%3A%5B%22JWST%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A1%2C%22page%22%3A1%7D
+
+SAVED SINGLE-RECORD REQUESTS
+Every file below is one complete response to its exact request, not a hand-extracted record.
+
+01_hst_24539722.json
+Record ID: 24539722
+Title: EXTRAGALACTIC H II REGIONS AND THE INTERSTELLAR MEDIUM
+GET https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obsid%22%2C%22values%22%3A%5B%2224539722%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A1%2C%22page%22%3A1%7D
+
+02_jwst_229862076.json
+Record ID: 229862076
+Title: NIRCam-NIRSpec galaxy assembly survey - GOODS-S - part #2
+GET https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obsid%22%2C%22values%22%3A%5B%22229862076%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A1%2C%22page%22%3A1%7D
+
+03_galex_191873.json
+Record ID: 191873
+Title: GI1_085092_NGC2784_spec
+GET https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obsid%22%2C%22values%22%3A%5B%22191873%22%5D%7D%2C%7B%22paramName%22%3A%22objID%22%2C%22values%22%3A%5B%22336830%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A2%2C%22page%22%3A1%7D
+
+04_tess_27266910.json
+Record ID: 27266910
+Title: TESS FFI
+GET https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obsid%22%2C%22values%22%3A%5B%2227266910%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A1%2C%22page%22%3A1%7D
+
+05_iue_274912.json
+Record ID: 274912
+Title: Non-Thermal Pressure and the Evolution of SNR Shocks
+GET https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A%22Mast.Caom.Filtered%22%2C%22params%22%3A%7B%22columns%22%3A%22%2A%22%2C%22filters%22%3A%5B%7B%22paramName%22%3A%22obsid%22%2C%22values%22%3A%5B%22274912%22%5D%7D%5D%7D%2C%22format%22%3A%22json%22%2C%22pagesize%22%3A1%2C%22page%22%3A1%7D
