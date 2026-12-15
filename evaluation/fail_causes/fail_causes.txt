@@ -1,0 +1,185 @@
+FAIL verdicts: 10232
+
+Cause                         verdicts   share   where
+the tool: code                   703    6.9 %
+    structure                    372    3.6 %   CERN Open Data G7.4 7, PANGAEA G4.3 144, PANGAEA G6.2 111, PANGAEA G6.3 31, PANGAEA G9.2 33, PANGAEA G9.3 46
+    address                        9    0.1 %   OpenML G9.4 6, OpenNeuro G9.4 1, PANGAEA G9.4 2
+    prose G9.2                   241    2.4 %   CERN Open Data G9.2 8, ENA G9.2 18, GBIF G9.2 41, MetaboLights G9.2 28, NOMAD G9.2 6, OpenML G9.2 58, OpenNeuro G9.2 10, PANGAEA G9.2 27, Zenodo G9.2 45
+    prose G9.3                    81    0.8 %   CERN Open Data G9.3 1, ENA G9.3 8, GBIF G9.3 4, MDposit G9.3 11, MetaboLights G9.3 1, NOMAD G9.3 6, OpenML G9.3 7, OpenNeuro G9.3 8, PANGAEA G9.3 18, Zenodo G9.3 17
+the tool: registry               338    3.3 %
+    extension                    338    3.3 %   CERN Open Data G5.3 162, OpenML G5.3 176
+the tool: mapping profile        769    7.5 %
+    role                         179    1.7 %   ENA G6.2 179
+    housekeeping                 194    1.9 %   OpenNeuro G5.3 194
+    organization                   4    0.0 %   GBIF G6.1 4
+    object                       196    1.9 %   CERN Open Data G7.2 6, PANGAEA G7.2 190
+    collection                   196    1.9 %   MDposit G9.2 196
+the tool: language model         116    1.1 %
+    same value                   116    1.1 %   MAST G5.2 116
+the tool, together              1926   18.8 %
+    cause "address": verdicts whose altered addresses contain the character # 4, ? 4, = 3, % 2, & 2
+repository without a field      2089   20.4 %   G7.3 1191, G7.4 898
+    profiles without a field for a place: CERN Open Data, ENA, MDposit, MetaboLights, NOMAD, OpenML, OpenNeuro
+    profiles without a field for a period: ENA, MDposit, MetaboLights, NOMAD, OpenNeuro
+    of them in MDposit and NOMAD (simulations and computations): 781
+the record                      6217   60.8 %
+
+FAIL verdicts by check: total | tool | no field | record
+  G2.1    273 |     0 |     0 |   273
+  G2.2    459 |     0 |     0 |   459
+  G3.1    557 |     0 |     0 |   557
+  G3.2    258 |     0 |     0 |   258
+  G4.1    339 |     0 |     0 |   339
+  G4.2    350 |     0 |     0 |   350
+  G4.3    232 |   144 |     0 |    88
+  G5.1     62 |     0 |     0 |    62
+  G5.2    797 |   116 |     0 |   681
+  G5.3   1026 |   532 |     0 |   494
+  G6.1     66 |     4 |     0 |    62
+  G6.2    291 |   290 |     0 |     1
+  G6.3     32 |    31 |     0 |     1
+  G6.4    412 |     0 |     0 |   412
+  G6.5     74 |     0 |     0 |    74
+  G7.1     33 |     0 |     0 |    33
+  G7.2    403 |   196 |     0 |   207
+  G7.3   1344 |     0 |  1191 |   153
+  G7.4   1144 |     7 |   898 |   239
+  G8.1    379 |     0 |     0 |   379
+  G9.1    386 |     0 |     0 |   386
+  G9.2    917 |   470 |     0 |   447
+  G9.3    208 |   127 |     0 |    81
+  G9.4    190 |     9 |     0 |   181
+
+FAIL verdicts by repository: total | tool | no field | record
+  CERN Open Data    913 |   184 |   156 |   573
+  ENA               897 |   205 |   325 |   367
+  GBIF              504 |    49 |     0 |   455
+  MAST              842 |   116 |     0 |   726
+  MDposit           965 |   207 |   385 |   373
+  MetaboLights      787 |    29 |   366 |   392
+  NOMAD            1360 |    12 |   396 |   952
+  Open Context      181 |     0 |     0 |   181
+  OpenML           1079 |   247 |   151 |   681
+  OpenNeuro         908 |   213 |   310 |   385
+  PANGAEA           889 |   602 |     0 |   287
+  Zenodo            907 |    62 |     0 |   845
+
+The largest groups of FAIL verdicts that follow from the record (repository, check: verdicts):
+  MDposit         G5.3  200
+  MAST            G9.2  199
+  NOMAD           G5.3  198
+  CERN Open Data  G7.2  194
+  NOMAD           G3.1  192
+  MetaboLights    G5.2  180
+  Open Context    G6.4  169
+  ENA             G5.2  169
+  MAST            G3.1  156
+  MAST            G2.2  155
+  MAST            G2.1  155
+  Zenodo          G7.4  146
+  CERN Open Data  G9.4  143
+  CERN Open Data  G9.2  143
+  OpenML          G4.2  127
+  OpenML          G4.1  126
+  GBIF            G6.4  122
+  NOMAD           G5.2  120
+  GBIF            G9.1  120
+  Zenodo          G7.3  119
+  NOMAD           G2.2  118
+  NOMAD           G2.1  118
+  MetaboLights    G9.1  96
+  Zenodo          G4.2  92
+  Zenodo          G4.1  92
+
+Checks that FAIL for at least 95% of the records of a repository, with the causes of these verdicts:
+  CERN Open Data  G5.3  FAIL 194 of 200 | tool 162, record 32 | main cause: tool
+  CERN Open Data  G7.2  FAIL 200 of 200 | record 194, tool 6 | main cause: record
+  ENA             G6.2  FAIL 179 of 187 | tool 179 | main cause: tool
+  MAST            G9.2  FAIL 199 of 200 | record 199 | main cause: record
+  MDposit         G5.3  FAIL 200 of 200 | record 200 | main cause: record
+  MDposit         G7.3  FAIL 197 of 200 | no field 197 | main cause: no field
+  MDposit         G9.2  FAIL 200 of 200 | tool 196, record 4 | main cause: tool
+  NOMAD           G3.1  FAIL 192 of 200 | record 192 | main cause: record
+  NOMAD           G5.3  FAIL 198 of 200 | record 198 | main cause: record
+  NOMAD           G7.3  FAIL 200 of 200 | no field 200 | main cause: no field
+  NOMAD           G7.4  FAIL 196 of 200 | no field 196 | main cause: no field
+  OpenNeuro       G5.3  FAIL 198 of 199 | tool 194, record 4 | main cause: tool
+  PANGAEA         G7.2  FAIL 200 of 200 | tool 190, record 10 | main cause: tool
+  combinations by main cause: tool 5, record 5, no field 3
+  FAIL verdicts attributed to the tool in the combinations whose main cause is the tool: 921 of 1926
+
+Sample for a check by hand: verdicts drawn at random from every cause (fixed seed).
+Each line gives the stored result (evaluation/results/<repository>/<file>), the check, the first failing value
+and what the tool says about it. The identifier of the record is the file name without "id_" and ".json".
+
+  the tool: code, structure (372 verdicts)
+    pangaea/id_PANGAEA.384359.json  G6.3  value "https://orcid.org/0000-0002-6100-4107" | Entry: The supplied entry has the wrong structure for this field.; Identifier linked to a named actor: Confirmed.
+    pangaea/id_PANGAEA.566159.json  G6.2  value "Jutta Hofmann" | Finding: Malformed actor entry.
+    pangaea/id_PANGAEA.773051.json  G6.3  value "https://orcid.org/0000-0002-6100-4107" | Entry: The supplied entry has the wrong structure for this field.; Identifier linked to a named actor: Confirmed.
+
+  the tool: code, address (9 verdicts)
+    openml/id_41552.json  G9.4  value "https://link.springer.com/article/10.1007%2Fs10994-016-5546-" | Destination: Not found. HTTP 404. https://link.springer.com/article/10.1007%252Fs10994-016-5546-z
+    openml/id_46685.json  G9.4  value "https://github.com/t-davidson/hate-speech-and-offensive-lang" | Destination: Not found. HTTP 404. https://github.com/t-davidson/hate-speech-and-offensive-language/tree/master%3Ftab%3Dreadme-ov-file
+    pangaea/id_PANGAEA.796794.json  G9.4  value "https://www.pangaea.de/helpers/Cores.php?B=ODP&C=Leg154&S=15" | Destination: Not found. HTTP 404. https://www.pangaea.de/helpers/Cores.php%3FB%3DODP%26C%3DLeg154%26S%3D154-928B_closeup%26ID%3D796794
+
+  the tool: code, prose G9.2 (241 verdicts)
+    metabolights/id_MTBLS1334.json  G9.2  value "MTBLS1333" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+    metabolights/id_MTBLS14962.json  G9.2  value "bioactive metabolites in ESNVs" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+    pangaea/id_PANGAEA.763336.json  G9.2  value "seacarb" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+
+  the tool: code, prose G9.3 (81 verdicts)
+    mdposit/id_MD-A00C7K.json  G9.3  value "Figure 2" | LLM reasoning: The assertion uses the generic phrase 'Related to', which does not map to a specific relation enum in the schema (e.g., cites, isPartOf
+    pangaea/id_PANGAEA.870608.json  G9.3  value "IODP Hole 357-M0068A" | LLM reasoning: The assertion 'Thin sections from IODP Hole 357-M0068A' describes the content or origin of the dataset but does not establish a specifi
+    zenodo/id_10367279.json  G9.3  value "Objaverse 1.0 / Sketchfab" | LLM reasoning: The assertion 'Source: Objaverse 1.0 / Sketchfab' indicates provenance but does not map to a specific relation enum (e.g., isDerivedFro
+
+  the tool: registry, extension (338 verdicts)
+    cern-open-data/id_18182.json  G5.3  value "001A7718-8C2D-E611-8D72-003048F5ADF8.root" | File format: No usable format, media type or filename extension was found.
+    cern-open-data/id_69854.json  G5.3  value "0736462F-F05A-2E40-8DFF-D31B1BBE9E6F.root" | File format: No usable format, media type or filename extension was found.
+    openml/id_487.json  G5.3  value "https://openml.org/datasets/0000/0487/dataset_487.pq" | File format: No usable format, media type or filename extension was found.
+
+  the tool: profile, role (179 verdicts)
+    ena/id_PRJDB13424.json  G6.2  value "Graduate School of Global Environmental Studies, Kyoto Unive" | LLM reasoning: The field provides the name of an academic institution but does not contain an explicit statement mapping this actor to a specific role
+    ena/id_PRJNA1220330.json  G6.2  value "Tongji University" | LLM reasoning: The field provides the name 'Tongji University' but does not contain an explicit statement mapping this actor to a specific role (e.g.,
+    ena/id_PRJNA488375.json  G6.2  value "Wuhan university" | LLM reasoning: The field contains only the name 'Wuhan university' without any explicit statement linking this actor to a specific role (e.g., 'Wuhan 
+
+  the tool: profile, housekeeping (194 verdicts)
+    openneuro/id_ds000105:3.0.0.json  G5.3  value "CHANGES" | File format: No usable format, media type or filename extension was found.
+    openneuro/id_ds003673:2.0.1.json  G5.3  value "CHANGES" | File format: No usable format, media type or filename extension was found.
+    openneuro/id_ds008214:1.0.0.json  G5.3  value "CHANGES" | File format: No usable format, media type or filename extension was found.
+
+  the tool: profile, organization (4 verdicts)
+    gbif/id_685cff6d-e439-4552-980c-5c73d647d1bf.json  G6.1  value "" | Name: Missing or unusable.
+    gbif/id_cef450df-7155-4c9d-9eb3-7b9b4d868bfa.json  G6.1  value "" | Name: Missing or unusable.
+    gbif/id_d982bcd7-6300-43e7-9405-fa9335b8734b.json  G6.1  value "" | Name: Missing or unusable.
+
+  the tool: profile, object (196 verdicts)
+    pangaea/id_PANGAEA.572758.json  G7.2  value "AGE" | Variable name: Present.; Variable linked to the studied entity: Missing.
+    pangaea/id_PANGAEA.821853.json  G7.2  value "DATE/TIME" | Variable name: Present.; Variable linked to the studied entity: Missing.
+    pangaea/id_PANGAEA.853149.json  G7.2  value "DATE/TIME" | Variable name: Present.; Variable linked to the studied entity: Missing.
+
+  the tool: profile, collection (196 verdicts)
+    mdposit/id_MD-A002H6.json  G9.2  value "cv19" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+    mdposit/id_MD-A003L4.json  G9.2  value "dynarepo" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+    mdposit/id_MD-A007RQ.json  G9.2  value "AB-DB" | Namespace: No namespace could be identified, so the syntax could not be assessed.
+
+  the tool: model, same value (116 verdicts)
+    mast/id_265247776.json  G5.2  value "" | LLM reasoning: The provided text 'Time series' is a generic dataset label or data product type. It does not describe the explicit representation (e.g.
+    mast/id_299868899.json  G5.2  value "" | LLM reasoning: The field 'dataproduct_type' with value 'Time series' is a generic dataset label or product type classification. It does not provide an
+    mast/id_73596463.json  G5.2  value "" | LLM reasoning: The field 'dataproduct_type' with value 'Time series' is a generic dataset label or type classification. It does not provide an explici
+
+  the repository: no field for a place or a period (2089 verdicts)
+    ena/id_PRJNA1516666.json  G7.3  value "" | LLM reasoning: The provided metadata describes a biological study on transcriptional changes but does not contain any information regarding geographic
+    openneuro/id_ds005868:1.0.1.json  G7.4  value "" | LLM reasoning: The provided text describes the location, personnel, and experimental procedure but does not contain any specific dates, years, or time
+    openneuro/id_ds005875:1.0.2.json  G7.3  value "" | LLM reasoning: The provided metadata describes the content of an MRI dataset (anatomical and functional scans) but does not specify a geographic locat
+
+  the record (6217 verdicts)
+    ena/id_PRJNA1053270.json  G4.1  value "" | Subject term: Missing or unusable.
+    mast/id_124185744.json  G3.1  No description identifies what the dataset contains.
+    mdposit/id_MD-A008TT.json  G2.2  value "" | LLM reasoning: The title 'mdCATH 1gjzA00' consists of a database identifier and a PDB ID. It does not contain a concrete subject, data form, scale, pl
+    metabolights/id_MTBLS8856.json  G6.4  value "" | Name: Missing or unusable.; Institution linked to producing or publishing the data: Confirmed.
+    nomad-central/id_BNz5DDgB9mK33DiTfwzTfqmD8AYi.json  G2.1  The record supplies no title.
+    openml/id_48102.json  G4.2  The record lists no subject terms to compare with its topic.
+    openneuro/id_ds002750:1.0.1.json  G2.2  value "" | LLM reasoning: The title 'YanDataBIDS' is a dataset identifier or name. It does not contain a concrete subject, data form, scale, place, time, or orig
+    openneuro/id_ds005492:1.0.1.json  G3.2  The descriptions add no identifiable fact about the data beyond the title.
+    pangaea/id_PANGAEA.440987.json  G5.2  value "" | LLM reasoning: The provided metadata only lists generic encoding formats ('Tabular data' and 'text/html') and a dataset title. It lacks an explicit re
+    zenodo/id_10876178.json  G6.4  The record supplies no institutional name or affiliation linked to producing or publishing the data.
